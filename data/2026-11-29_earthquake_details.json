@@ -1,0 +1,92 @@
+[
+  {
+    "depth_km": 10,
+    "id": "us6000ued7",
+    "magnitude_type": "mb",
+    "significance": 369,
+    "stations": 30,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 6.6125,
+    "id": "tx2026xnbtiv",
+    "magnitude_type": "ml",
+    "significance": 148,
+    "stations": 31,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 10,
+    "id": "us6000uecw",
+    "magnitude_type": "mww",
+    "significance": 416,
+    "stations": 83,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 4.16,
+    "id": "uu80166726",
+    "magnitude_type": "ml",
+    "significance": 158,
+    "stations": 36,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 10,
+    "id": "us6000ueci",
+    "magnitude_type": "mb",
+    "significance": 326,
+    "stations": 44,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 18.1,
+    "id": "aka2026xqpbex",
+    "magnitude_type": "ml",
+    "significance": 188,
+    "stations": 34,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 11.66,
+    "id": "ci41582824",
+    "magnitude_type": "ml",
+    "significance": 182,
+    "stations": 111,
+    "status": "automatic",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 188.452,
+    "id": "us6000uec7",
+    "magnitude_type": "mb",
+    "significance": 312,
+    "stations": 74,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 7.011,
+    "id": "us6000uebx",
+    "magnitude_type": "ml",
+    "significance": 96,
+    "stations": 15,
+    "status": "reviewed",
+    "tsunami": 0
+  },
+  {
+    "depth_km": 201.4,
+    "id": "aka2026xqkqyr",
+    "magnitude_type": "ml",
+    "significance": 96,
+    "stations": 68,
+    "status": "automatic",
+    "tsunami": 0
+  }
+]

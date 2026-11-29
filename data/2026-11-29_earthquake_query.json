@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -178.205,
+    -12.8423,
+    4.16,
+    166.345,
+    60.324,
+    201.4
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -13.484,
+          -7.7016,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ued7",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ued7",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ued7&format=geojson",
+        "dmin": 0.898,
+        "felt": null,
+        "gap": 97,
+        "ids": ",us6000ued7,",
+        "mag": 4.9,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 30,
+        "place": "105 km ENE of Georgetown, Saint Helena",
+        "rms": 0.65,
+        "sig": 369,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1795988899654,
+        "title": "M 4.9 - 105 km ENE of Georgetown, Saint Helena",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1795989784040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ued7"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -104.058,
+          31.549,
+          6.6125
+        ],
+        "type": "Point"
+      },
+      "id": "tx2026xnbtiv",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "2026xnbtiv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026xnbtiv&format=geojson",
+        "dmin": 0,
+        "felt": null,
+        "gap": 60,
+        "ids": ",us6000ued4,tx2026xnbtiv,",
+        "mag": 3.1,
+        "magType": "ml",
+        "mmi": null,
+        "net": "tx",
+        "nst": 31,
+        "place": "36 km NW of Toyah, Texas",
+        "rms": 0.1,
+        "sig": 148,
+        "sources": ",us,tx,",
+        "status": "reviewed",
+        "time": 1795987644702,
+        "title": "M 3.1 - 36 km NW of Toyah, Texas",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1795988678202,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026xnbtiv"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          166.345,
+          -12.8423,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uecw",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uecw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uecw&format=geojson",
+        "dmin": 7.914,
+        "felt": null,
+        "gap": 65,
+        "ids": ",us6000uecw,",
+        "mag": 5.2,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 83,
+        "place": "173 km NW of Sola, Vanuatu",
+        "rms": 0.82,
+        "sig": 416,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1795984147811,
+        "title": "M 5.2 - 173 km NW of Sola, Vanuatu",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1795985216040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uecw"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -112.918833333333,
+          38.508,
+          4.16
+        ],
+        "type": "Point"
+      },
+      "id": "uu80166726",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "80166726",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=uu80166726&format=geojson",
+        "dmin": 0.01655,
+        "felt": null,
+        "gap": 42,
+        "ids": ",us6000uecs,uu80166726,",
+        "mag": 3.2,
+        "magType": "ml",
+        "mmi": 2.92,
+        "net": "uu",
+        "nst": 36,
+        "place": "14 km NNE of Milford, Utah",
+        "rms": 0.19,
+        "sig": 158,
+        "sources": ",us,uu,",
+        "status": "reviewed",
+        "time": 1795983172850,
+        "title": "M 3.2 - 14 km NNE of Milford, Utah",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1795990544021,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80166726"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -80.3943,
+          7.5906,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ueci",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ueci",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueci&format=geojson",
+        "dmin": 1.66,
+        "felt": null,
+        "gap": 133,
+        "ids": ",us6000ueci,",
+        "mag": 4.6,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 44,
+        "place": "5 km SSW of Bayano, Panama",
+        "rms": 1.06,
+        "sig": 326,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1795980762642,
+        "title": "M 4.6 - 5 km SSW of Bayano, Panama",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1795982205040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueci"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -178.205,
+          51.33,
+          18.1
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xqpbex",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xqpbex",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xqpbex&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 204,
+        "ids": ",aka2026xqpbex,",
+        "mag": 3.5,
+        "magType": "ml",
+        "mmi": 3.352,
+        "net": "ak",
+        "nst": 34,
+        "place": "124 km WSW of Adak, Alaska",
+        "rms": 0.6,
+        "sig": 188,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1795974790603,
+        "title": "M 3.5 - 124 km WSW of Adak, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1795980648966,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xqpbex"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -118.46117,
+          33.848,
+          11.66
+        ],
+        "type": "Point"
+      },
+      "id": "ci41582824",
+      "properties": {
+        "alert": null,
+        "cdi": 3.8,
+        "code": "41582824",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41582824&format=geojson",
+        "dmin": 0.09819,
+        "felt": 122,
+        "gap": 62,
+        "ids": ",ci41582824,",
+        "mag": 2.97,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ci",
+        "nst": 111,
+        "place": "6 km WSW of Hermosa Beach, CA",
+        "rms": 0.25999999,
+        "sig": 182,
+        "sources": ",ci,",
+        "status": "automatic",
+        "time": 1795972788150,
+        "title": "M 3.0 - 6 km WSW of Hermosa Beach, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1795991195724,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41582824"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          158.034,
+          53.6988,
+          188.452
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uec7",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uec7",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uec7&format=geojson",
+        "dmin": 0.625,
+        "felt": null,
+        "gap": 121,
+        "ids": ",us6000uec7,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 74,
+        "place": "61 km NNW of Yelizovo, Russia",
+        "rms": 0.78,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1795971877471,
+        "title": "M 4.5 - 61 km NNW of Yelizovo, Russia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1795972906040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uec7"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -104.4985,
+          31.61,
+          7.011
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uebx",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uebx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uebx&format=geojson",
+        "dmin": 0.059,
+        "felt": null,
+        "gap": 73,
+        "ids": ",us6000uebx,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 15,
+        "place": "63 km S of Whites City, New Mexico",
+        "rms": 0.31,
+        "sig": 96,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1795968013413,
+        "title": "M 2.5 - 63 km S of Whites City, New Mexico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1795969329040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uebx"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -153.689,
+          60.324,
+          201.4
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xqkqyr",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xqkqyr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xqkqyr&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 134,
+        "ids": ",aka2026xqkqyr,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 68,
+        "place": "37 km ENE of Port Alsworth, Alaska",
+        "rms": 0.8,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1795966885168,
+        "title": "M 2.5 - 37 km ENE of Port Alsworth, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1795967044765,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xqkqyr"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.8.4",
+    "generated": 1795991895000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
