@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -179.2695,
+    -31.1051,
+    5,
+    177.351,
+    62.031,
+    245.745
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          176.738,
+          51.799,
+          8.4
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xtijxu",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xtijxu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtijxu&format=geojson",
+        "dmin": 1.1,
+        "felt": null,
+        "gap": 197,
+        "ids": ",aka2026xtijxu,",
+        "mag": 4.2,
+        "magType": "ml",
+        "mmi": 2.807,
+        "net": "ak",
+        "nst": 17,
+        "place": "268 km ESE of Attu Station, Alaska",
+        "rms": 0.6,
+        "sig": 271,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1796103138425,
+        "title": "M 4.2 - 268 km ESE of Attu Station, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796105783828,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtijxu"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -151.232,
+          62.031,
+          79.6
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xtidxk",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xtidxk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtidxk&format=geojson",
+        "dmin": 0.5,
+        "felt": null,
+        "gap": 48,
+        "ids": ",aka2026xtidxk,",
+        "mag": 2.9,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 95,
+        "place": "9 km ENE of Skwentna, Alaska",
+        "rms": 0.7,
+        "sig": 129,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796102720152,
+        "title": "M 2.9 - 9 km ENE of Skwentna, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796102899425,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtidxk"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.5086666666667,
+          19.1555,
+          24.81
+        ],
+        "type": "Point"
+      },
+      "id": "pr71540523",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71540523",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71540523&format=geojson",
+        "dmin": 0.8375,
+        "felt": null,
+        "gap": 265,
+        "ids": ",pr71540523,",
+        "mag": 3.11,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 16,
+        "place": "76 km N of Tierras Nuevas Poniente, Puerto Rico",
+        "rms": 0.14,
+        "sig": 149,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1796101609860,
+        "title": "M 3.1 - 76 km N of Tierras Nuevas Poniente, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796102546340,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540523"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          56.5794,
+          38.8381,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ueqp",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ueqp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueqp&format=geojson",
+        "dmin": 7.997,
+        "felt": null,
+        "gap": 193,
+        "ids": ",us6000ueqp,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 12,
+        "place": "30 km ESE of Serdar, Turkmenistan",
+        "rms": 0.57,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796096055543,
+        "title": "M 4.3 - 30 km ESE of Serdar, Turkmenistan",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796097119040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqp"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          177.351,
+          51.718,
+          6.2
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xtdkgy",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xtdkgy",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtdkgy&format=geojson",
+        "dmin": 0.8,
+        "felt": null,
+        "gap": 193,
+        "ids": ",aka2026xtdkgy,",
+        "mag": 4.1,
+        "magType": "ml",
+        "mmi": 3.412,
+        "net": "ak",
+        "nst": 13,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "rms": 0.8,
+        "sig": 259,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1796094164812,
+        "title": "M 4.1 - Rat Islands, Aleutian Islands, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796106312277,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdkgy"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          177.26,
+          51.85,
+          9.3
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xtdjdi",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xtdjdi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtdjdi&format=geojson",
+        "dmin": 0.8,
+        "felt": null,
+        "gap": 186,
+        "ids": ",aka2026xtdjdi,",
+        "mag": 4,
+        "magType": "ml",
+        "mmi": 4.029,
+        "net": "ak",
+        "nst": 14,
+        "place": "298 km ESE of Attu Station, Alaska",
+        "rms": 0.4,
+        "sig": 246,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1796094086413,
+        "title": "M 4.0 - 298 km ESE of Attu Station, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796106441318,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdjdi"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.644,
+          59.776,
+          86.4
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xtdedb",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xtdedb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtdedb&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 83,
+        "ids": ",aka2026xtdedb,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 71,
+        "place": "45 km W of Anchor Point, Alaska",
+        "rms": 0.6,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796093739333,
+        "title": "M 2.5 - 45 km W of Anchor Point, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796093934435,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtdedb"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -68.6811,
+          -21.2458,
+          125.537
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ueqc",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ueqc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueqc&format=geojson",
+        "dmin": 0.757,
+        "felt": null,
+        "gap": 87,
+        "ids": ",us6000ueqc,",
+        "mag": 4.2,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 20,
+        "place": "44 km W of Ollag\u00fce, Chile",
+        "rms": 0.82,
+        "sig": 271,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796092922219,
+        "title": "M 4.2 - 44 km W of Ollag\u00fce, Chile",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796095864040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqc"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -179.2695,
+          -31.1051,
+          245.745
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ueqh",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ueqh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ueqh&format=geojson",
+        "dmin": 2.187,
+        "felt": null,
+        "gap": 111,
+        "ids": ",us6000ueqh,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 18,
+        "place": "Kermadec Islands region",
+        "rms": 1.31,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796092738456,
+        "title": "M 4.3 - Kermadec Islands region",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796095545040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ueqh"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -137.559,
+          58.732,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xtcirg",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xtcirg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xtcirg&format=geojson",
+        "dmin": 1,
+        "felt": null,
+        "gap": 136,
+        "ids": ",us6000ueq8,aka2026xtcirg,",
+        "mag": 2.9,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 34,
+        "place": "92 km NW of Elfin Cove, Alaska",
+        "rms": 0.8,
+        "sig": 129,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1796092232138,
+        "title": "M 2.9 - 92 km NW of Elfin Cove, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796092729040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xtcirg"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.8.4",
+    "generated": 1796107192000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
