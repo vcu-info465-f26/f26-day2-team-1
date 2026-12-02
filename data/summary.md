@@ -1,3 +1,3 @@
-**Data covered:** 09-17-2026 to 12-01-2026 (UTC).
+**Data covered:** 09-17-2026 to 12-02-2026 (UTC).
 
-The average magnitude of deep earthquakes (≥ 30 km) is 3.98, compared with 3.82 for shallow earthquakes (< 30 km). Deep events also have a higher average significance, 258.20 versus 244.72 for shallow events. Overall, 480 earthquakes were recorded in the period.
+The dataset includes 490 earthquakes. The average magnitude of deep events (≥ 30 km) is 3.99, slightly higher than the shallow events (< 30 km) average of 3.82. Deep earthquakes also have a higher average significance score (259.62) compared with shallow earthquakes (244.10).

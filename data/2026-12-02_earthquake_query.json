@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -155.44033813477,
+    -0.6007,
+    -3.35,
+    156.4191,
+    59.835,
+    293.008
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          99.9295,
+          -0.6007,
+          111.281
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uf1n",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uf1n",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf1n&format=geojson",
+        "dmin": 4.584,
+        "felt": null,
+        "gap": 56,
+        "ids": ",us6000uf1n,",
+        "mag": 5,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 84,
+        "place": "21 km W of Pariaman, Indonesia",
+        "rms": 0.89,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796217468163,
+        "title": "M 5.0 - 21 km W of Pariaman, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796218404040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf1n"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.961,
+          59.835,
+          107.8
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026xvsbgx",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026xvsbgx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026xvsbgx&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 66,
+        "ids": ",aka2026xvsbgx,",
+        "mag": 3.2,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 169,
+        "place": "63 km W of Anchor Point, Alaska",
+        "rms": 1,
+        "sig": 158,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796214087895,
+        "title": "M 3.2 - 63 km W of Anchor Point, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796214405751,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026xvsbgx"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -155.440338134766,
+          19.0588340759277,
+          35.689998626709
+        ],
+        "type": "Point"
+      },
+      "id": "hv75079177",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75079177",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=hv75079177&format=geojson",
+        "dmin": 0.09825,
+        "felt": null,
+        "gap": 196,
+        "ids": ",us6000uf1d,hv75079177,",
+        "mag": 2.7,
+        "magType": "ml",
+        "mmi": null,
+        "net": "hv",
+        "nst": 56,
+        "place": "14 km E of Naalehu, Hawaii",
+        "rms": 0.189999998,
+        "sig": 112,
+        "sources": ",us,hv,",
+        "status": "automatic",
+        "time": 1796213067650,
+        "title": "M 2.7 - 14 km E of Naalehu, Hawaii",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796215622040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75079177"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          156.4191,
+          50.3578,
+          72.111
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uf17",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uf17",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf17&format=geojson",
+        "dmin": 2.867,
+        "felt": null,
+        "gap": 117,
+        "ids": ",us6000uf17,",
+        "mag": 5.2,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 91,
+        "place": "40 km SSE of Severo-Kuril\u2019sk, Russia",
+        "rms": 0.92,
+        "sig": 416,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796209650222,
+        "title": "M 5.2 - 40 km SSE of Severo-Kuril\u2019sk, Russia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796210490040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf17"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          141.5482,
+          44.9641,
+          293.008
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uf16",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uf16",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf16&format=geojson",
+        "dmin": 1.126,
+        "felt": null,
+        "gap": 83,
+        "ids": ",us6000uf16,",
+        "mag": 4.1,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 78,
+        "place": "17 km WNW of Teshio, Japan",
+        "rms": 0.6,
+        "sig": 259,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796208910840,
+        "title": "M 4.1 - 17 km WNW of Teshio, Japan",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796211569040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf16"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          126.7949,
+          1.2493,
+          91.54
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uf0z",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uf0z",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf0z&format=geojson",
+        "dmin": 9.393,
+        "felt": null,
+        "gap": 89,
+        "ids": ",us6000uf0z,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 27,
+        "place": "82 km NW of Ternate, Indonesia",
+        "rms": 0.52,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796207602970,
+        "title": "M 4.5 - 82 km NW of Ternate, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796214132040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0z"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          141.5853,
+          36.6745,
+          35
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uf10",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uf10",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf10&format=geojson",
+        "dmin": 2.719,
+        "felt": null,
+        "gap": 139,
+        "ids": ",us6000uf10,",
+        "mag": 4.4,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 38,
+        "place": "75 km SE of Iwaki, Japan",
+        "rms": 0.59,
+        "sig": 298,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796207425853,
+        "title": "M 4.4 - 75 km SE of Iwaki, Japan",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796209385040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf10"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          150.7488,
+          45.3331,
+          35
+        ],
+        "type": "Point"
+      },
+      "id": "us6000uf0v",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000uf0v",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000uf0v&format=geojson",
+        "dmin": 5.784,
+        "felt": null,
+        "gap": 116,
+        "ids": ",us6000uf0v,",
+        "mag": 5.1,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 126,
+        "place": "225 km E of Kuril\u2019sk, Russia",
+        "rms": 0.8,
+        "sig": 400,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796205701758,
+        "title": "M 5.1 - 225 km E of Kuril\u2019sk, Russia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796206758040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uf0v"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -109.896166666667,
+          41.5695,
+          -3.35
+        ],
+        "type": "Point"
+      },
+      "id": "uu80166951",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "80166951",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=uu80166951&format=geojson",
+        "dmin": 0.1215,
+        "felt": null,
+        "gap": 154,
+        "ids": ",us6000uf0s,uu80166951,",
+        "mag": 3.29,
+        "magType": "ml",
+        "mmi": 4.338,
+        "net": "uu",
+        "nst": 32,
+        "place": "4 km NW of Little America, Wyoming",
+        "rms": 0.36,
+        "sig": 167,
+        "sources": ",us,uu,",
+        "status": "reviewed",
+        "time": 1796202437810,
+        "title": "M 3.3 - 4 km NW of Little America, Wyoming",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796209852769,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80166951"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -67.2988333333333,
+          18.6953333333333,
+          7.09
+        ],
+        "type": "Point"
+      },
+      "id": "pr71540628",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71540628",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71540628&format=geojson",
+        "dmin": 0.2484,
+        "felt": null,
+        "gap": 300,
+        "ids": ",pr71540628,",
+        "mag": 3.01,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 23,
+        "place": "30 km NW of San Antonio, Puerto Rico",
+        "rms": 0.34,
+        "sig": 139,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1796200647680,
+        "title": "M 3.0 - 30 km NW of San Antonio, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796201959060,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71540628"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.8.4",
+    "generated": 1796219141000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
