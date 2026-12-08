@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -172.6446,
+    -17.1496,
+    7.7,
+    177.15,
+    60.356,
+    208.9
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          166.98,
+          -12.398,
+          208.9
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ugxm",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ugxm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugxm&format=geojson",
+        "dmin": 7.503,
+        "felt": null,
+        "gap": 103,
+        "ids": ",us6000ugxm,",
+        "mag": 4.9,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 70,
+        "place": "174 km NNW of Sola, Vanuatu",
+        "rms": 0.69,
+        "sig": 369,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796703491701,
+        "title": "M 4.9 - 174 km NNW of Sola, Vanuatu",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796704447040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugxm"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.09,
+          60.356,
+          84.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ygcnwb",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ygcnwb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ygcnwb&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 50,
+        "ids": ",aka2026ygcnwb,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 102,
+        "place": "40 km WNW of Clam Gulch, Alaska",
+        "rms": 0.6,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796700735583,
+        "title": "M 2.6 - 40 km WNW of Clam Gulch, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796700935542,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ygcnwb"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          176.843,
+          51.709,
+          7.7
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yfyybc",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yfyybc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yfyybc&format=geojson",
+        "dmin": 1.1,
+        "felt": null,
+        "gap": 201,
+        "ids": ",aka2026yfyybc,",
+        "mag": 4.1,
+        "magType": "ml",
+        "mmi": 2.692,
+        "net": "ak",
+        "nst": 23,
+        "place": "279 km ESE of Attu Station, Alaska",
+        "rms": 1.2,
+        "sig": 259,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1796694246869,
+        "title": "M 4.1 - 279 km ESE of Attu Station, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796705194974,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yfyybc"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -172.6446,
+          -17.1496,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ugx6",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ugx6",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugx6&format=geojson",
+        "dmin": 3.215,
+        "felt": null,
+        "gap": 71,
+        "ids": ",us6000ugx6,",
+        "mag": 5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 43,
+        "place": "180 km SE of Hihifo, Tonga",
+        "rms": 0.84,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796693331251,
+        "title": "M 5.0 - 180 km SE of Hihifo, Tonga",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796694368040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx6"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.9073333333333,
+          18.584,
+          17.84
+        ],
+        "type": "Point"
+      },
+      "id": "pr71541088",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71541088",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71541088&format=geojson",
+        "dmin": 0.2255,
+        "felt": null,
+        "gap": 236,
+        "ids": ",pr71541088,",
+        "mag": 2.5,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 8,
+        "place": "12 km NNE of Quebradillas, Puerto Rico",
+        "rms": 0.3,
+        "sig": 96,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1796692410620,
+        "title": "M 2.5 - 12 km NNE of Quebradillas, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796693178290,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541088"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          176.6892,
+          51.5186,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ugx4",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ugx4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugx4&format=geojson",
+        "dmin": 1.241,
+        "felt": null,
+        "gap": 214,
+        "ids": ",aka2026yfxpjm,us6000ugx4,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": 2.671,
+        "net": "us",
+        "nst": 44,
+        "place": "281 km ESE of Attu Station, Alaska",
+        "rms": 1.12,
+        "sig": 284,
+        "sources": ",ak,us,",
+        "status": "reviewed",
+        "time": 1796691844954,
+        "title": "M 4.3 - 281 km ESE of Attu Station, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796693821040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx4"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          116.7154,
+          -8.3377,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ugww",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ugww",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugww&format=geojson",
+        "dmin": 4.47,
+        "felt": null,
+        "gap": 61,
+        "ids": ",us6000ugww,",
+        "mag": 5,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 60,
+        "place": "18 km NNE of Labuan Lombok, Indonesia",
+        "rms": 0.75,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796691825602,
+        "title": "M 5.0 - 18 km NNE of Labuan Lombok, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796692736040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugww"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -118.4825,
+          33.851,
+          12.33
+        ],
+        "type": "Point"
+      },
+      "id": "ci41586992",
+      "properties": {
+        "alert": null,
+        "cdi": 3.4,
+        "code": "41586992",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41586992&format=geojson",
+        "dmin": 0.103,
+        "felt": 191,
+        "gap": 52,
+        "ids": ",ci41586992,",
+        "mag": 2.97,
+        "magType": "ml",
+        "mmi": 2.824,
+        "net": "ci",
+        "nst": 168,
+        "place": "8 km WSW of Manhattan Beach, CA",
+        "rms": 0.23,
+        "sig": 201,
+        "sources": ",ci,",
+        "status": "reviewed",
+        "time": 1796690626190,
+        "title": "M 3.0 - 8 km WSW of Manhattan Beach, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,shakemap,",
+        "tz": null,
+        "updated": 1796704469413,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586992"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          177.15,
+          51.824,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us6000ugx2",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "6000ugx2",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us6000ugx2&format=geojson",
+        "dmin": 0.887,
+        "felt": null,
+        "gap": 189,
+        "ids": ",aka2026yfuncw,us6000ugx2,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": 3.429,
+        "net": "us",
+        "nst": 54,
+        "place": "293 km ESE of Attu Station, Alaska",
+        "rms": 0.98,
+        "sig": 284,
+        "sources": ",ak,us,",
+        "status": "reviewed",
+        "time": 1796686285972,
+        "title": "M 4.3 - 293 km ESE of Attu Station, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796705184040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000ugx2"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -118.49833,
+          33.84033,
+          11.16
+        ],
+        "type": "Point"
+      },
+      "id": "ci41586944",
+      "properties": {
+        "alert": null,
+        "cdi": 3.6,
+        "code": "41586944",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41586944&format=geojson",
+        "dmin": 0.1189,
+        "felt": 1796,
+        "gap": 53,
+        "ids": ",ci41586944,us6000ugw0,",
+        "mag": 3.65,
+        "magType": "mw",
+        "mmi": 3.804,
+        "net": "ci",
+        "nst": 174,
+        "place": "9 km WSW of Hermosa Beach, CA",
+        "rms": 0.24,
+        "sig": 565,
+        "sources": ",ci,us,",
+        "status": "reviewed",
+        "time": 1796684329960,
+        "title": "M 3.7 - 9 km WSW of Hermosa Beach, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,shakemap,",
+        "tz": null,
+        "updated": 1796705295475,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41586944"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.8.4",
+    "generated": 1796705703000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
