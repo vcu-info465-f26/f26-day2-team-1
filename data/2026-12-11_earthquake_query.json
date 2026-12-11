@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -155.83533333333,
+    18.091,
+    0.5,
+    177.162,
+    65.235,
+    93.4
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -152.623,
+          60.006,
+          93.4
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ylzcgf",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ylzcgf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ylzcgf&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 69,
+        "ids": ",aka2026ylzcgf,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 95,
+        "place": "50 km W of Happy Valley, Alaska",
+        "rms": 0.6,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796975207366,
+        "title": "M 2.5 - 50 km W of Happy Valley, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796975394944,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylzcgf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -154.214,
+          61.727,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ylxpyt",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ylxpyt",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ylxpyt&format=geojson",
+        "dmin": 0.8,
+        "felt": null,
+        "gap": 68,
+        "ids": ",aka2026ylxpyt,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 39,
+        "place": "76 km ENE of Lime Village, Alaska",
+        "rms": 0.6,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796972558798,
+        "title": "M 2.5 - 76 km ENE of Lime Village, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796972670366,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylxpyt"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -67.164,
+          18.091,
+          7.69
+        ],
+        "type": "Point"
+      },
+      "id": "pr71541353",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71541353",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71541353&format=geojson",
+        "dmin": 0.09879,
+        "felt": null,
+        "gap": 194,
+        "ids": ",pr71541353,",
+        "mag": 2.72,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 14,
+        "place": "1 km WNW of Cabo Rojo, Puerto Rico",
+        "rms": 0.24,
+        "sig": 114,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1796971770710,
+        "title": "M 2.7 - 1 km WNW of Cabo Rojo, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796972736160,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541353"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -149.416,
+          65.235,
+          9.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ylwwnd",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ylwwnd",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ylwwnd&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 55,
+        "ids": ",aka2026ylwwnd,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 41,
+        "place": "9 km NNW of Minto, Alaska",
+        "rms": 0.8,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796971212792,
+        "title": "M 2.6 - 9 km NNW of Minto, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796971405333,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylwwnd"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          94.5294,
+          28.4659,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5je",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5je",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5je&format=geojson",
+        "dmin": 3.222,
+        "felt": null,
+        "gap": 114,
+        "ids": ",us7000u5je,",
+        "mag": 4.8,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 47,
+        "place": "16 km ESE of Shi Yomi, India",
+        "rms": 0.81,
+        "sig": 354,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1796968014753,
+        "title": "M 4.8 - 16 km ESE of Shi Yomi, India",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796972673040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5je"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          177.162,
+          51.694,
+          11.8
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yluyhr",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yluyhr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yluyhr&format=geojson",
+        "dmin": 0.9,
+        "felt": null,
+        "gap": 330,
+        "ids": ",aka2026yluyhr,",
+        "mag": 4.1,
+        "magType": "ml",
+        "mmi": 3.23,
+        "net": "ak",
+        "nst": 10,
+        "place": "Rat Islands, Aleutian Islands, Alaska",
+        "rms": 0.5,
+        "sig": 259,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1796967727801,
+        "title": "M 4.1 - Rat Islands, Aleutian Islands, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796972735178,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yluyhr"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -149.296,
+          65.178,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ylusym",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ylusym",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ylusym&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 72,
+        "ids": ",aka2026ylusym,",
+        "mag": 3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 70,
+        "place": "3 km NE of Minto, Alaska",
+        "rms": 1.4,
+        "sig": 138,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796967370076,
+        "title": "M 3.0 - 3 km NE of Minto, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796967585294,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ylusym"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -149.407,
+          65.217,
+          0.5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yluewz",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yluewz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yluewz&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 45,
+        "ids": ",aka2026yluewz,",
+        "mag": 3.2,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 111,
+        "place": "7 km NNW of Minto, Alaska",
+        "rms": 1.3,
+        "sig": 158,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1796966394752,
+        "title": "M 3.2 - 7 km NNW of Minto, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1796966654459,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yluewz"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -149.4,
+          65.228,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yltogv",
+      "properties": {
+        "alert": "green",
+        "cdi": 5.4,
+        "code": "a2026yltogv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yltogv&format=geojson",
+        "dmin": 0.1,
+        "felt": 1219,
+        "gap": 30,
+        "ids": ",aka2026yltogv,us7000u5j2,",
+        "mag": 5.2,
+        "magType": "ml",
+        "mmi": 5.46,
+        "net": "ak",
+        "nst": 195,
+        "place": "8 km NNW of Minto, Alaska",
+        "rms": 1.9,
+        "sig": 956,
+        "sources": ",ak,us,",
+        "status": "reviewed",
+        "time": 1796965244616,
+        "title": "M 5.2 - 8 km NNW of Minto, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,event-sequence,ground-failure,losspager,moment-tensor,oaf,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1796975915824,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yltogv"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -155.835333333333,
+          19.9605,
+          9.68
+        ],
+        "type": "Point"
+      },
+      "id": "hv75083422",
+      "properties": {
+        "alert": null,
+        "cdi": 3.8,
+        "code": "75083422",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=hv75083422&format=geojson",
+        "dmin": 0.1728,
+        "felt": 53,
+        "gap": 135,
+        "ids": ",hv75083422,",
+        "mag": 3.12,
+        "magType": "ml",
+        "mmi": null,
+        "net": "hv",
+        "nst": 47,
+        "place": "1 km S of Puako, Hawaii",
+        "rms": 0.2,
+        "sig": 170,
+        "sources": ",hv,",
+        "status": "reviewed",
+        "time": 1796964422480,
+        "title": "M 3.1 - 1 km S of Puako, Hawaii",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1796975770246,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75083422"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1796975998000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
