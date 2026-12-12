@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -177.1658,
+    -32.786,
+    2.5,
+    126.7571,
+    57.372,
+    184.734
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -156.16,
+          55.975,
+          2.5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yntssx",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yntssx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yntssx&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 157,
+        "ids": ",aka2026yntssx,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 20,
+        "place": "143 km ESE of Chignik, Alaska",
+        "rms": 0.9,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797059095331,
+        "title": "M 2.5 - 143 km ESE of Chignik, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797059185228,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yntssx"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          107.9608,
+          -9.706,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5sj",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5sj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5sj&format=geojson",
+        "dmin": 2.355,
+        "felt": null,
+        "gap": 60,
+        "ids": ",us7000u5sj,",
+        "mag": 4.6,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 28,
+        "place": "247 km SSW of Cilacap, Indonesia",
+        "rms": 1.18,
+        "sig": 326,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797045935187,
+        "title": "M 4.6 - 247 km SSW of Cilacap, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797047020040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5sj"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -154.094,
+          57.341,
+          53.2
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ynkfsm",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ynkfsm",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ynkfsm&format=geojson",
+        "dmin": 0.5,
+        "felt": null,
+        "gap": 79,
+        "ids": ",us7000u5s8,aka2026ynkfsm,",
+        "mag": 3.5,
+        "magType": "ml",
+        "mmi": 2.928,
+        "net": "ak",
+        "nst": 113,
+        "place": "23 km SSW of Larsen Bay, Alaska",
+        "rms": 0.6,
+        "sig": 188,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1797042020924,
+        "title": "M 3.5 - 23 km SSW of Larsen Bay, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797043419040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynkfsm"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -68.2836666666667,
+          18.207,
+          124.94
+        ],
+        "type": "Point"
+      },
+      "id": "pr71541418",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71541418",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71541418&format=geojson",
+        "dmin": 0.3195,
+        "felt": null,
+        "gap": 221,
+        "ids": ",pr71541418,",
+        "mag": 3.38,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 15,
+        "place": "39 km ESE of Boca de Yuma, Dominican Republic",
+        "rms": 0.41,
+        "sig": 176,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1797041259610,
+        "title": "M 3.4 - 39 km ESE of Boca de Yuma, Dominican Republic",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797043307390,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541418"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -67.2237,
+          -24.477,
+          184.734
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5s4",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5s4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5s4&format=geojson",
+        "dmin": 1.752,
+        "felt": null,
+        "gap": 76,
+        "ids": ",us7000u5s4,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 27,
+        "place": "96 km WSW of San Antonio de los Cobres, Argentina",
+        "rms": 0.74,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797040997396,
+        "title": "M 4.3 - 96 km WSW of San Antonio de los Cobres, Argentina",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797042692040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s4"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          126.7571,
+          2.7403,
+          35
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5s0",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5s0",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5s0&format=geojson",
+        "dmin": 14.534,
+        "felt": null,
+        "gap": 103,
+        "ids": ",us7000u5s0,",
+        "mag": 5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 47,
+        "place": "178 km NW of Tobelo, Indonesia",
+        "rms": 0.91,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797038431651,
+        "title": "M 5.0 - 178 km NW of Tobelo, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797039503040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5s0"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -155.838,
+          57.372,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ynibyb",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ynibyb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ynibyb&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 60,
+        "ids": ",us7000u5ry,aka2026ynibyb,",
+        "mag": 3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 64,
+        "place": "85 km WSW of Karluk, Alaska",
+        "rms": 0.7,
+        "sig": 138,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1797038158402,
+        "title": "M 3.0 - 85 km WSW of Karluk, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797040373040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ynibyb"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -103.7933,
+          32.0001,
+          9.922
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5ru",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5ru",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5ru&format=geojson",
+        "dmin": 0.105,
+        "felt": null,
+        "gap": 32,
+        "ids": ",us7000u5ru,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 38,
+        "place": "36 km SE of Malaga, New Mexico",
+        "rms": 0.31,
+        "sig": 104,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797036644191,
+        "title": "M 2.6 - 36 km SE of Malaga, New Mexico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797037389040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5ru"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -177.1658,
+          51.871,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5rr",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5rr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5rr&format=geojson",
+        "dmin": 0.008,
+        "felt": null,
+        "gap": 61,
+        "ids": ",av94545773,us7000u5rr,aka2026ynfzxf,",
+        "mag": 4.1,
+        "magType": "mb",
+        "mmi": 4.317,
+        "net": "us",
+        "nst": 58,
+        "place": "36 km W of Adak, Alaska",
+        "rms": 0.99,
+        "sig": 259,
+        "sources": ",av,us,ak,",
+        "status": "reviewed",
+        "time": 1797034457736,
+        "title": "M 4.1 - 36 km W of Adak, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797036559040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rr"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -71.7427,
+          -32.786,
+          30.051
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5rf",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5rf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5rf&format=geojson",
+        "dmin": 0.25,
+        "felt": null,
+        "gap": 187,
+        "ids": ",us7000u5rf,",
+        "mag": 3.8,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 21,
+        "place": "29 km NNW of Valpara\u00edso, Chile",
+        "rms": 0.83,
+        "sig": 222,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797031616881,
+        "title": "M 3.8 - 29 km NNW of Valpara\u00edso, Chile",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797056971040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5rf"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797062927000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
