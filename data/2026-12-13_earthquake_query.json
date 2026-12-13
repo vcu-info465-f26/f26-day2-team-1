@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -156.104,
+    -21.1518,
+    5.0232,
+    179.9984,
+    62.14,
+    150.117
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -104.3429,
+          31.6039,
+          9.79
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5yk",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5yk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5yk&format=geojson",
+        "dmin": 0.149,
+        "felt": null,
+        "gap": 61,
+        "ids": ",us7000u5yk,",
+        "mag": 3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 37,
+        "place": "61 km WNW of Toyah, Texas",
+        "rms": 0.34,
+        "sig": 138,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797142360839,
+        "title": "M 3.0 - 61 km WNW of Toyah, Texas",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797142689040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5yk"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -116.74084,
+          34.016,
+          15
+        ],
+        "type": "Point"
+      },
+      "id": "ci41589472",
+      "properties": {
+        "alert": null,
+        "cdi": 3.1,
+        "code": "41589472",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41589472&format=geojson",
+        "dmin": 0.05879,
+        "felt": 73,
+        "gap": 25,
+        "ids": ",ci41589472,",
+        "mag": 3.35,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ci",
+        "nst": 113,
+        "place": "12 km NNE of Cabazon, CA",
+        "rms": 0.189999998,
+        "sig": 195,
+        "sources": ",ci,",
+        "status": "reviewed",
+        "time": 1797134087930,
+        "title": "M 3.4 - 12 km NNE of Cabazon, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797141233369,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41589472"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.7,
+          59.423,
+          72.6
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ypjajo",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ypjajo",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ypjajo&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 98,
+        "ids": ",aka2026ypjajo,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 56,
+        "place": "44 km W of Nanwalek, Alaska",
+        "rms": 0.6,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797133406020,
+        "title": "M 2.6 - 44 km W of Nanwalek, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797133625662,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypjajo"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          143.5522,
+          -6.381,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5xn",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5xn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xn&format=geojson",
+        "dmin": 4.668,
+        "felt": null,
+        "gap": 74,
+        "ids": ",us7000u5xn,",
+        "mag": 4.9,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 33,
+        "place": "28 km SSW of Mendi, Papua New Guinea",
+        "rms": 0.67,
+        "sig": 369,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797126715884,
+        "title": "M 4.9 - 28 km SSW of Mendi, Papua New Guinea",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797129330040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xn"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          143.9904,
+          21.783,
+          150.117
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5xh",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5xh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xh&format=geojson",
+        "dmin": 14.828,
+        "felt": null,
+        "gap": 83,
+        "ids": ",us7000u5xh,",
+        "mag": 5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 77,
+        "place": "Mariana Islands region",
+        "rms": 0.8,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797124554844,
+        "title": "M 5.0 - Mariana Islands region",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",event-sequence,oaf,origin,phase-data,",
+        "tz": null,
+        "updated": 1797139565322,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xh"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -104.408,
+          31.641,
+          5.0232
+        ],
+        "type": "Point"
+      },
+      "id": "tx2026ylfdsi",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "2026ylfdsi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=tx2026ylfdsi&format=geojson",
+        "dmin": 0,
+        "felt": null,
+        "gap": 72,
+        "ids": ",us7000u5xg,tx2026ylfdsi,",
+        "mag": 2.8,
+        "magType": "ml",
+        "mmi": null,
+        "net": "tx",
+        "nst": 39,
+        "place": "59 km S of Whites City, New Mexico",
+        "rms": 0.2,
+        "sig": 121,
+        "sources": ",us,tx,",
+        "status": "reviewed",
+        "time": 1797123424365,
+        "title": "M 2.8 - 59 km S of Whites City, New Mexico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797124745574,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/tx2026ylfdsi"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -150.981,
+          62.14,
+          76.7
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ypcqtb",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ypcqtb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ypcqtb&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 85,
+        "ids": ",aka2026ypcqtb,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 60,
+        "place": "27 km NE of Skwentna, Alaska",
+        "rms": 0.6,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797121952382,
+        "title": "M 2.6 - 27 km NE of Skwentna, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797122135530,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypcqtb"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -68.6009,
+          -21.1518,
+          138.385
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5x9",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5x9",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5x9&format=geojson",
+        "dmin": 0.834,
+        "felt": null,
+        "gap": 52,
+        "ids": ",us7000u5x9,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 39,
+        "place": "36 km WNW of Ollag\u00fce, Chile",
+        "rms": 1.01,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797121945551,
+        "title": "M 4.5 - 36 km WNW of Ollag\u00fce, Chile",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797124425040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5x9"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          179.9984,
+          51.5153,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u5xf",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u5xf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u5xf&format=geojson",
+        "dmin": 0.439,
+        "felt": null,
+        "gap": 166,
+        "ids": ",aka2026ypbxgf,us7000u5xf,",
+        "mag": 3.4,
+        "magType": "ml",
+        "mmi": 3.402,
+        "net": "us",
+        "nst": 17,
+        "place": "236 km W of Adak, Alaska",
+        "rms": 0.42,
+        "sig": 178,
+        "sources": ",ak,us,",
+        "status": "reviewed",
+        "time": 1797120595925,
+        "title": "M 3.4 - 236 km W of Adak, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797124190040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u5xf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -156.104,
+          57.612,
+          108.8
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ypatet",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ypatet",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ypatet&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 147,
+        "ids": ",aka2026ypatet,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 38,
+        "place": "78 km E of Ugashik, Alaska",
+        "rms": 0.5,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797118518049,
+        "title": "M 2.6 - 78 km E of Ugashik, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797118785120,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ypatet"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797142826000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
