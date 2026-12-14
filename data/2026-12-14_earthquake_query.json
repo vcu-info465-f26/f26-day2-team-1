@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -173.1255,
+    -60.3389,
+    5.460000038147,
+    156.0153,
+    57.209,
+    180.084
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          156.0153,
+          -7.5759,
+          95.477
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u639",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u639",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u639&format=geojson",
+        "dmin": 4.309,
+        "felt": null,
+        "gap": 64,
+        "ids": ",us7000u639,",
+        "mag": 5.1,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 59,
+        "place": "108 km WNW of Gizo, Solomon Islands",
+        "rms": 0.7,
+        "sig": 400,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797224158474,
+        "title": "M 5.1 - 108 km WNW of Gizo, Solomon Islands",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797225125040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u639"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -67.0403,
+          19.663,
+          32
+        ],
+        "type": "Point"
+      },
+      "id": "pr2026348000",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "2026348000",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr2026348000&format=geojson",
+        "dmin": 1.1975,
+        "felt": null,
+        "gap": 248,
+        "ids": ",pr2026348000,",
+        "mag": 3.61,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 23,
+        "place": "128 km N of Isabela, Puerto Rico",
+        "rms": 0.25,
+        "sig": 200,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1797223900690,
+        "title": "M 3.6 - 128 km N of Isabela, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797226687183,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026348000"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          16.3928,
+          39.5949,
+          21.974
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u631",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u631",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u631&format=geojson",
+        "dmin": 0.597,
+        "felt": null,
+        "gap": 100,
+        "ids": ",us7000u631,",
+        "mag": 4.1,
+        "magType": "mwr",
+        "mmi": null,
+        "net": "us",
+        "nst": 23,
+        "place": "2 km WNW of San Cosmo Albanese, Italy",
+        "rms": 0.7,
+        "sig": 259,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797222920374,
+        "title": "M 4.1 - 2 km WNW of San Cosmo Albanese, Italy",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",moment-tensor,origin,phase-data,",
+        "tz": null,
+        "updated": 1797223769040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u631"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -25.0963,
+          -60.3389,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u62v",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u62v",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u62v&format=geojson",
+        "dmin": 8.642,
+        "felt": null,
+        "gap": 90,
+        "ids": ",us7000u62v,",
+        "mag": 4.9,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 31,
+        "place": "South Sandwich Islands region",
+        "rms": 0.76,
+        "sig": 369,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797217677988,
+        "title": "M 4.9 - South Sandwich Islands region",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797218776040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62v"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -151.06,
+          57.209,
+          13
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yrdlzz",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yrdlzz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yrdlzz&format=geojson",
+        "dmin": 1,
+        "felt": null,
+        "gap": 219,
+        "ids": ",aka2026yrdlzz,",
+        "mag": 2.9,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 55,
+        "place": "86 km ESE of Chiniak, Alaska",
+        "rms": 0.7,
+        "sig": 129,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797217227625,
+        "title": "M 2.9 - 86 km ESE of Chiniak, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797217424669,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yrdlzz"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.262496948242,
+          36.6254997253418,
+          7.17000007629395
+        ],
+        "type": "Point"
+      },
+      "id": "nc75477986",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75477986",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75477986&format=geojson",
+        "dmin": 0.04444,
+        "felt": null,
+        "gap": 42,
+        "ids": ",nc75477986,us7000u62p,",
+        "mag": 2.86,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 69,
+        "place": "15 km NW of Pinnacles, CA",
+        "rms": 0.25,
+        "sig": 126,
+        "sources": ",nc,us,",
+        "status": "automatic",
+        "time": 1797214907590,
+        "title": "M 2.9 - 15 km NW of Pinnacles, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797218264040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477986"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -173.1255,
+          -15.6923,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u62m",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u62m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u62m&format=geojson",
+        "dmin": 2.2,
+        "felt": null,
+        "gap": 126,
+        "ids": ",us7000u62m,",
+        "mag": 5.2,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 36,
+        "place": "77 km ENE of Hihifo, Tonga",
+        "rms": 1.11,
+        "sig": 416,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797214163581,
+        "title": "M 5.2 - 77 km ENE of Hihifo, Tonga",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797215360040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62m"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.266502380371,
+          36.6254997253418,
+          6.76999998092651
+        ],
+        "type": "Point"
+      },
+      "id": "nc75477976",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75477976",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75477976&format=geojson",
+        "dmin": 0.04141,
+        "felt": null,
+        "gap": 42,
+        "ids": ",nc75477976,us7000u62l,",
+        "mag": 2.99,
+        "magType": "ml",
+        "mmi": null,
+        "net": "nc",
+        "nst": 69,
+        "place": "15 km NW of Pinnacles, CA",
+        "rms": 0.26,
+        "sig": 138,
+        "sources": ",nc,us,",
+        "status": "automatic",
+        "time": 1797214065530,
+        "title": "M 3.0 - 15 km NW of Pinnacles, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,",
+        "tz": null,
+        "updated": 1797217262040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477976"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -123.207168579102,
+          39.2701683044434,
+          5.46000003814697
+        ],
+        "type": "Point"
+      },
+      "id": "nc75477956",
+      "properties": {
+        "alert": null,
+        "cdi": 3.1,
+        "code": "75477956",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75477956&format=geojson",
+        "dmin": 0.03536,
+        "felt": 6,
+        "gap": 41,
+        "ids": ",nc75477956,",
+        "mag": 2.58,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 33,
+        "place": "1 km NNW of Redwood Valley, CA",
+        "rms": 0.05,
+        "sig": 104,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1797210636460,
+        "title": "M 2.6 - 1 km NNW of Redwood Valley, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797212542467,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75477956"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          122.619,
+          -8.4027,
+          180.084
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u62h",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u62h",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u62h&format=geojson",
+        "dmin": 4.41,
+        "felt": null,
+        "gap": 123,
+        "ids": ",us7000u62h,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 20,
+        "place": "50 km ENE of Maumere, Indonesia",
+        "rms": 1.15,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797210272452,
+        "title": "M 4.3 - 50 km ENE of Maumere, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797214035040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u62h"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797229087000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
