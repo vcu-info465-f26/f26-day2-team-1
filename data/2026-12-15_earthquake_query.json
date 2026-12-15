@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -162.496,
+    -22.9821,
+    5,
+    164.2648,
+    66.058,
+    235.282
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -114.2734,
+          31.7744,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6bi",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u6bi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6bi&format=geojson",
+        "dmin": 0.811,
+        "felt": null,
+        "gap": 220,
+        "ids": ",us7000u6bi,",
+        "mag": 3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 22,
+        "place": "23 km ENE of Golfo de Santa Clara, Mexico",
+        "rms": 0.86,
+        "sig": 138,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797337122029,
+        "title": "M 3.0 - 23 km ENE of Golfo de Santa Clara, Mexico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797337548040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6bi"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -162.496,
+          66.058,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ytqitw",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ytqitw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ytqitw&format=geojson",
+        "dmin": 1,
+        "felt": null,
+        "gap": 86,
+        "ids": ",aka2026ytqitw,",
+        "mag": 3.3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 23,
+        "place": "10 km E of Deering, Alaska",
+        "rms": 0.9,
+        "sig": 168,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797333683561,
+        "title": "M 3.3 - 10 km E of Deering, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797334145817,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytqitw"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -130.2837,
+          50.6721,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6b8",
+      "properties": {
+        "alert": "green",
+        "cdi": null,
+        "code": "7000u6b8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6b8&format=geojson",
+        "dmin": 1.371,
+        "felt": null,
+        "gap": 134,
+        "ids": ",us7000u6b8,",
+        "mag": 4,
+        "magType": "mb",
+        "mmi": 0,
+        "net": "us",
+        "nst": 32,
+        "place": "226 km W of Port McNeill, Canada",
+        "rms": 0.72,
+        "sig": 246,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797333681991,
+        "title": "M 4.0 - 226 km W of Port McNeill, Canada",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797335095502,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6b8"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.185,
+          59.612,
+          71.6
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ytmikp",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ytmikp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ytmikp&format=geojson",
+        "dmin": 0.5,
+        "felt": null,
+        "gap": 107,
+        "ids": ",aka2026ytmikp,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 68,
+        "place": "27 km SW of Anchor Point, Alaska",
+        "rms": 0.7,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797326472908,
+        "title": "M 2.5 - 27 km SW of Anchor Point, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797326624571,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytmikp"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -153.317,
+          59.892,
+          150.5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026ytljwi",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026ytljwi",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026ytljwi&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 101,
+        "ids": ",aka2026ytljwi,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 94,
+        "place": "45 km ENE of Pedro Bay, Alaska",
+        "rms": 0.7,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797324775248,
+        "title": "M 2.5 - 45 km ENE of Pedro Bay, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797324974359,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026ytljwi"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          163.9162,
+          59.2538,
+          27.735
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6ac",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u6ac",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6ac&format=geojson",
+        "dmin": 6.719,
+        "felt": null,
+        "gap": 126,
+        "ids": ",us7000u6ac,",
+        "mag": 4.8,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 55,
+        "place": "48 km E of Ossora, Russia",
+        "rms": 0.43,
+        "sig": 354,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797322091754,
+        "title": "M 4.8 - 48 km E of Ossora, Russia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797326911040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6ac"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.6082,
+          -22.9821,
+          235.282
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6a6",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u6a6",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6a6&format=geojson",
+        "dmin": 1.448,
+        "felt": null,
+        "gap": 41,
+        "ids": ",us7000u6a6,",
+        "mag": 4.6,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 37,
+        "place": "97 km WSW of Abra Pampa, Argentina",
+        "rms": 0.95,
+        "sig": 326,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797317028868,
+        "title": "M 4.6 - 97 km WSW of Abra Pampa, Argentina",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797327696040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a6"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          163.9549,
+          59.3804,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6a3",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u6a3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6a3&format=geojson",
+        "dmin": 6.721,
+        "felt": null,
+        "gap": 40,
+        "ids": ",usauto7000u6a3,us7000u6a3,",
+        "mag": 5.3,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 109,
+        "place": "52 km ENE of Ossora, Russia",
+        "rms": 0.88,
+        "sig": 432,
+        "sources": ",usauto,us,",
+        "status": "reviewed",
+        "time": 1797315717042,
+        "title": "M 5.3 - 52 km ENE of Ossora, Russia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "tz": null,
+        "updated": 1797316696040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6a3"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          73.9144,
+          38.4143,
+          142.531
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u69m",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u69m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u69m&format=geojson",
+        "dmin": 1.962,
+        "felt": null,
+        "gap": 98,
+        "ids": ",us7000u69m,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 22,
+        "place": "27 km N of Murghob, Tajikistan",
+        "rms": 0.8,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797310538345,
+        "title": "M 4.3 - 27 km N of Murghob, Tajikistan",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797311629040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u69m"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          164.2648,
+          59.3096,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u699",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u699",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u699&format=geojson",
+        "dmin": 6.888,
+        "felt": null,
+        "gap": 157,
+        "ids": ",us7000u699,",
+        "mag": 4.8,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 38,
+        "place": "68 km E of Ossora, Russia",
+        "rms": 0.77,
+        "sig": 354,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797303253684,
+        "title": "M 4.8 - 68 km E of Ossora, Russia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797304051040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u699"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797338043000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
