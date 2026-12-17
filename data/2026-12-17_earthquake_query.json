@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -158.52,
+    -58.9473,
+    2.6,
+    139.6236,
+    62.913,
+    511.107
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -25.6355,
+          -58.9473,
+          103.648
+        ],
+        "type": "Point"
+      },
+      "id": "usd001616m",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "d001616m",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=usd001616m&format=geojson",
+        "dmin": 7.591,
+        "felt": null,
+        "gap": 89,
+        "ids": ",usd001616m,",
+        "mag": 4.8,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 50,
+        "place": "South Sandwich Islands region",
+        "rms": 0.62,
+        "sig": 354,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797533840125,
+        "title": "M 4.8 - South Sandwich Islands region",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797535678040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/usd001616m"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -158.52,
+          55.377,
+          11.1
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yxvcto",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yxvcto",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxvcto&format=geojson",
+        "dmin": 0.8,
+        "felt": null,
+        "gap": 312,
+        "ids": ",aka2026yxvcto,",
+        "mag": 2.8,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 9,
+        "place": "71 km SSE of Perryville, Alaska",
+        "rms": 0.2,
+        "sig": 121,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797529395002,
+        "title": "M 2.8 - 71 km SSE of Perryville, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797529472422,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxvcto"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -153.069,
+          59.059,
+          73.2
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yxuabd",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yxuabd",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxuabd&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 89,
+        "ids": ",us7000u6ui,aka2026yxuabd,",
+        "mag": 3.3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 124,
+        "place": "73 km WSW of Nanwalek, Alaska",
+        "rms": 0.9,
+        "sig": 168,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1797527418986,
+        "title": "M 3.3 - 73 km WSW of Nanwalek, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797528464040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxuabd"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          139.6236,
+          27.964,
+          511.107
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6uf",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u6uf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6uf&format=geojson",
+        "dmin": 7.576,
+        "felt": null,
+        "gap": 110,
+        "ids": ",us7000u6uf,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 95,
+        "place": "Bonin Islands, Japan region",
+        "rms": 0.73,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797526394201,
+        "title": "M 4.5 - Bonin Islands, Japan region",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797527504040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6uf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -150.52,
+          62.913,
+          95.5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yxsoot",
+      "properties": {
+        "alert": "green",
+        "cdi": null,
+        "code": "a2026yxsoot",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxsoot&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 26,
+        "ids": ",us7000u6tg,aka2026yxsoot,",
+        "mag": 3.9,
+        "magType": "ml",
+        "mmi": 2.387,
+        "net": "ak",
+        "nst": 163,
+        "place": "48 km NNE of Petersville, Alaska",
+        "rms": 1.1,
+        "sig": 234,
+        "sources": ",us,ak,",
+        "status": "reviewed",
+        "time": 1797524811584,
+        "title": "M 3.9 - 48 km NNE of Petersville, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",losspager,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797532306138,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxsoot"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.4365,
+          -7.7548,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6td",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u6td",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6td&format=geojson",
+        "dmin": 2.807,
+        "felt": null,
+        "gap": 129,
+        "ids": ",us7000u6td,",
+        "mag": 4.8,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 29,
+        "place": "94 km N of Ruteng, Indonesia",
+        "rms": 0.63,
+        "sig": 354,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797522146109,
+        "title": "M 4.8 - 94 km N of Ruteng, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797523202040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6td"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -150.219,
+          61.453,
+          51.4
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yxprtc",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yxprtc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxprtc&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 37,
+        "ids": ",aka2026yxprtc,",
+        "mag": 2.9,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 93,
+        "place": "16 km WSW of Big Lake, Alaska",
+        "rms": 0.8,
+        "sig": 129,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797519633769,
+        "title": "M 2.9 - 16 km WSW of Big Lake, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797519802647,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxprtc"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -158.296,
+          55.167,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yxpinr",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yxpinr",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxpinr&format=geojson",
+        "dmin": 1.1,
+        "felt": null,
+        "gap": 324,
+        "ids": ",aka2026yxpinr,",
+        "mag": 3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 7,
+        "place": "98 km SSE of Perryville, Alaska",
+        "rms": 0.2,
+        "sig": 138,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797519041314,
+        "title": "M 3.0 - 98 km SSE of Perryville, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797519142573,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxpinr"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          120.3596,
+          -7.8869,
+          13.121
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u6t1",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u6t1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u6t1&format=geojson",
+        "dmin": 2.917,
+        "felt": null,
+        "gap": 65,
+        "ids": ",us7000u6t1,",
+        "mag": 5.1,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 79,
+        "place": "80 km N of Ruteng, Indonesia",
+        "rms": 0.76,
+        "sig": 400,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797518217427,
+        "title": "M 5.1 - 80 km N of Ruteng, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797520312040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u6t1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -158.225,
+          54.783,
+          2.6
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yxmflk",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yxmflk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yxmflk&format=geojson",
+        "dmin": 1.4,
+        "felt": null,
+        "gap": 227,
+        "ids": ",aka2026yxmflk,",
+        "mag": 3.6,
+        "magType": "ml",
+        "mmi": 1.941,
+        "net": "ak",
+        "nst": 28,
+        "place": "138 km SSE of Perryville, Alaska",
+        "rms": 0.5,
+        "sig": 199,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1797513375423,
+        "title": "M 3.6 - 138 km SSE of Perryville, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797526475708,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yxmflk"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797539227000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
