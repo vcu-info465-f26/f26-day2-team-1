@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -179.0011,
+    -24.6684,
+    3.5999999046326,
+    121.9855,
+    67.3945,
+    393.152
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -26.5235,
+          0.6797,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u75e",
+      "properties": {
+        "alert": "green",
+        "cdi": null,
+        "code": "7000u75e",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u75e&format=geojson",
+        "dmin": 11.377,
+        "felt": null,
+        "gap": 71,
+        "ids": ",us7000u75e,",
+        "mag": 5.5,
+        "magType": "mww",
+        "mmi": 0,
+        "net": "us",
+        "nst": 84,
+        "place": "central Mid-Atlantic Ridge",
+        "rms": 1.47,
+        "sig": 465,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797622975555,
+        "title": "M 5.5 - central Mid-Atlantic Ridge",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",losspager,moment-tensor,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797624613224,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u75e"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -179.0011,
+          -24.6684,
+          393.152
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u751",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u751",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u751&format=geojson",
+        "dmin": 4.657,
+        "felt": null,
+        "gap": 110,
+        "ids": ",us7000u751,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 31,
+        "place": "south of the Fiji Islands",
+        "rms": 0.86,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797618541169,
+        "title": "M 4.3 - south of the Fiji Islands",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797620103040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u751"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          121.9855,
+          0.256,
+          193.271
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u74t",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u74t",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u74t&format=geojson",
+        "dmin": 5.691,
+        "felt": null,
+        "gap": 69,
+        "ids": ",us7000u74t,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 61,
+        "place": "123 km WSW of Gorontalo, Indonesia",
+        "rms": 0.83,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797617002303,
+        "title": "M 4.5 - 123 km WSW of Gorontalo, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797618262040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u74t"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -149.918,
+          62.271,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yzrkjf",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yzrkjf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yzrkjf&format=geojson",
+        "dmin": 0.2,
+        "felt": null,
+        "gap": 65,
+        "ids": ",aka2026yzrkjf,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 49,
+        "place": "11 km ESE of Talkeetna, Alaska",
+        "rms": 0.8,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797616277603,
+        "title": "M 2.5 - 11 km ESE of Talkeetna, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797616402754,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yzrkjf"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -115.088,
+          32.109,
+          9.99
+        ],
+        "type": "Point"
+      },
+      "id": "ci41591824",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "41591824",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41591824&format=geojson",
+        "dmin": 0.1214,
+        "felt": null,
+        "gap": 56,
+        "ids": ",ci41591824,",
+        "mag": 3.21,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ci",
+        "nst": 32,
+        "place": "12 km SW of Estacion Coahuila, B.C., MX",
+        "rms": 0.41,
+        "sig": 159,
+        "sources": ",ci,",
+        "status": "reviewed",
+        "time": 1797612036870,
+        "title": "M 3.2 - 12 km SW of Estacion Coahuila, B.C., MX",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797614846820,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41591824"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.49666595459,
+          37.058666229248,
+          3.59999990463257
+        ],
+        "type": "Point"
+      },
+      "id": "nc75480211",
+      "properties": {
+        "alert": null,
+        "cdi": 3.4,
+        "code": "75480211",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75480211&format=geojson",
+        "dmin": 0.03462,
+        "felt": 33,
+        "gap": 44,
+        "ids": ",nc75480211,",
+        "mag": 2.77,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 72,
+        "place": "9 km NE of Gilroy, CA",
+        "rms": 0.13,
+        "sig": 129,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1797611817590,
+        "title": "M 2.8 - 9 km NE of Gilroy, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797623779445,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480211"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.167,
+          19.1671666666667,
+          23.05
+        ],
+        "type": "Point"
+      },
+      "id": "pr71541793",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71541793",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71541793&format=geojson",
+        "dmin": 0.7881,
+        "felt": null,
+        "gap": 263,
+        "ids": ",pr71541793,",
+        "mag": 2.89,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 17,
+        "place": "77 km N of San Juan, Puerto Rico",
+        "rms": 0.38,
+        "sig": 128,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1797610490740,
+        "title": "M 2.9 - 77 km N of San Juan, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797613081440,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71541793"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -153.407,
+          57.326,
+          42.8
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026yznpep",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026yznpep",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026yznpep&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 158,
+        "ids": ",aka2026yznpep,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 29,
+        "place": "15 km NNW of Old Harbor, Alaska",
+        "rms": 0.4,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797609414514,
+        "title": "M 2.6 - 15 km NNW of Old Harbor, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797609492431,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026yznpep"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -141.4178,
+          67.3945,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u72t",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u72t",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u72t&format=geojson",
+        "dmin": 1.222,
+        "felt": null,
+        "gap": 88,
+        "ids": ",us7000u72t,",
+        "mag": 2.7,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 18,
+        "place": "129 km NE of Chalkyitsik, Alaska",
+        "rms": 0.68,
+        "sig": 112,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797606422453,
+        "title": "M 2.7 - 129 km NE of Chalkyitsik, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797609332040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u72t"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.475166320801,
+          35.9953346252441,
+          7.59000015258789
+        ],
+        "type": "Point"
+      },
+      "id": "nc75480151",
+      "properties": {
+        "alert": null,
+        "cdi": 2.5,
+        "code": "75480151",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75480151&format=geojson",
+        "dmin": 0.1086,
+        "felt": 10,
+        "gap": 156,
+        "ids": ",nc75480151,",
+        "mag": 2.54,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 40,
+        "place": "9 km ESE of Lopez Point, CA",
+        "rms": 0.12,
+        "sig": 102,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1797601185620,
+        "title": "M 2.5 - 9 km ESE of Lopez Point, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797623350258,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480151"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797625607000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
