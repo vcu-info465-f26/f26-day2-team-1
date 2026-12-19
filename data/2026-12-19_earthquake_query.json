@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -178.6966,
+    -32.2451,
+    6.2600002288818,
+    176.6493,
+    59.78,
+    525.171
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -178.6966,
+          -29.0162,
+          213.822
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7b4",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7b4",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7b4&format=geojson",
+        "dmin": 0.708,
+        "felt": null,
+        "gap": 71,
+        "ids": ",us7000u7b4,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 51,
+        "place": "Kermadec Islands, New Zealand",
+        "rms": 0.47,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797704999491,
+        "title": "M 4.5 - Kermadec Islands, New Zealand",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797706615040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7b4"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -118.48867,
+          33.8465,
+          10.27
+        ],
+        "type": "Point"
+      },
+      "id": "ci41592392",
+      "properties": {
+        "alert": null,
+        "cdi": 3.4,
+        "code": "41592392",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41592392&format=geojson",
+        "dmin": 0.1095,
+        "felt": 61,
+        "gap": 100,
+        "ids": ",ci41592392,us7000u7aw,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ci",
+        "nst": 108,
+        "place": "8 km WSW of Manhattan Beach, CA",
+        "rms": 0.26,
+        "sig": 125,
+        "sources": ",ci,us,",
+        "status": "reviewed",
+        "time": 1797701506660,
+        "title": "M 2.6 - 8 km WSW of Manhattan Beach, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797707522643,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41592392"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          176.6493,
+          51.6404,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7au",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7au",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7au&format=geojson",
+        "dmin": 1.234,
+        "felt": null,
+        "gap": 120,
+        "ids": ",aka2026zbmafv,us7000u7au,",
+        "mag": 4.4,
+        "magType": "mb",
+        "mmi": 3.163,
+        "net": "us",
+        "nst": 88,
+        "place": "271 km ESE of Attu Station, Alaska",
+        "rms": 0.72,
+        "sig": 298,
+        "sources": ",ak,us,",
+        "status": "reviewed",
+        "time": 1797700129681,
+        "title": "M 4.4 - 271 km ESE of Attu Station, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797707268748,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7au"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -120.391502380371,
+          35.8408317565918,
+          6.26000022888184
+        ],
+        "type": "Point"
+      },
+      "id": "nc75480661",
+      "properties": {
+        "alert": null,
+        "cdi": 3.9,
+        "code": "75480661",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75480661&format=geojson",
+        "dmin": 0.03218,
+        "felt": 65,
+        "gap": 89,
+        "ids": ",nc75480661,us7000u7an,",
+        "mag": 3.93,
+        "magType": "ml",
+        "mmi": 4.229,
+        "net": "nc",
+        "nst": 61,
+        "place": "7 km SSE of Parkfield, CA",
+        "rms": 0.09,
+        "sig": 263,
+        "sources": ",nc,us,",
+        "status": "reviewed",
+        "time": 1797697397540,
+        "title": "M 3.9 - 7 km SSE of Parkfield, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,moment-tensor,nearby-cities,origin,phase-data,scitech-link,shakemap,",
+        "tz": null,
+        "updated": 1797709282197,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75480661"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -153.165,
+          59.78,
+          127.7
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zbjomx",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zbjomx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zbjomx&format=geojson",
+        "dmin": 0.2,
+        "felt": null,
+        "gap": 137,
+        "ids": ",aka2026zbjomx,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 54,
+        "place": "52 km E of Pedro Bay, Alaska",
+        "rms": 0.7,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797695780596,
+        "title": "M 2.5 - 52 km E of Pedro Bay, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797695991999,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zbjomx"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -104.4024,
+          31.6598,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7aj",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7aj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7aj&format=geojson",
+        "dmin": 0.084,
+        "felt": null,
+        "gap": 62,
+        "ids": ",us7000u7aj,",
+        "mag": 2.7,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 35,
+        "place": "57 km S of Whites City, New Mexico",
+        "rms": 0.45,
+        "sig": 112,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797693549282,
+        "title": "M 2.7 - 57 km S of Whites City, New Mexico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797700926040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7aj"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -177.9005,
+          -18.1089,
+          525.171
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7af",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7af",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7af&format=geojson",
+        "dmin": 3.071,
+        "felt": null,
+        "gap": 81,
+        "ids": ",us7000u7af,",
+        "mag": 4.9,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 57,
+        "place": "294 km E of Levuka, Fiji",
+        "rms": 0.89,
+        "sig": 369,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797691413467,
+        "title": "M 4.9 - 294 km E of Levuka, Fiji",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797692451040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7af"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          147.0957,
+          -5.5269,
+          183.341
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7ae",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7ae",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7ae&format=geojson",
+        "dmin": 3.471,
+        "felt": null,
+        "gap": 120,
+        "ids": ",us7000u7ae,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 42,
+        "place": "132 km N of Lae, Papua New Guinea",
+        "rms": 0.96,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797691160993,
+        "title": "M 4.3 - 132 km N of Lae, Papua New Guinea",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797699518040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ae"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -71.8391,
+          -32.2451,
+          35.453
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7ad",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7ad",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7ad&format=geojson",
+        "dmin": 0.76,
+        "felt": null,
+        "gap": 186,
+        "ids": ",us7000u7ad,",
+        "mag": 4.2,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 25,
+        "place": "61 km WNW of La Ligua, Chile",
+        "rms": 0.72,
+        "sig": 271,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797691101762,
+        "title": "M 4.2 - 61 km WNW of La Ligua, Chile",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797698857040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ad"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          70.8944,
+          36.46,
+          210.61
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7ac",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7ac",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7ac&format=geojson",
+        "dmin": 2.242,
+        "felt": null,
+        "gap": 31,
+        "ids": ",us7000u7ac,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 124,
+        "place": "45 km S of Jurm, Afghanistan",
+        "rms": 0.81,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797689638751,
+        "title": "M 4.5 - 45 km S of Jurm, Afghanistan",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797692597040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7ac"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797709316000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
