@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -172.5998,
+    -17.6194,
+    5,
+    -121.36283111572,
+    61.886,
+    166.1
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -159.218,
+          55.632,
+          87.1
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zdmtsv",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zdmtsv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zdmtsv&format=geojson",
+        "dmin": 0.4,
+        "felt": null,
+        "gap": 167,
+        "ids": ",aka2026zdmtsv,",
+        "mag": 2.8,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 34,
+        "place": "31 km S of Perryville, Alaska",
+        "rms": 0.5,
+        "sig": 121,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797795050446,
+        "title": "M 2.8 - 31 km S of Perryville, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797795148145,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdmtsv"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.298,
+          60.229,
+          97.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zdlzkw",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zdlzkw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zdlzkw&format=geojson",
+        "dmin": 0.2,
+        "felt": null,
+        "gap": 58,
+        "ids": ",aka2026zdlzkw,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 79,
+        "place": "40 km WNW of Ninilchik, Alaska",
+        "rms": 0.5,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797793639807,
+        "title": "M 2.5 - 40 km WNW of Ninilchik, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797793833117,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdlzkw"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -155.504165649414,
+          19.2000007629395,
+          30.7000007629395
+        ],
+        "type": "Point"
+      },
+      "id": "hv75087162",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75087162",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=hv75087162&format=geojson",
+        "dmin": 0.04837,
+        "felt": null,
+        "gap": 78,
+        "ids": ",hv75087162,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "hv",
+        "nst": 54,
+        "place": "2 km W of P\u0101hala, Hawaii",
+        "rms": 0.170000002,
+        "sig": 104,
+        "sources": ",hv,",
+        "status": "automatic",
+        "time": 1797782227090,
+        "title": "M 2.6 - 2 km W of P\u0101hala, Hawaii",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797782442940,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087162"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -155.497497558594,
+          19.1713333129883,
+          30.2800006866455
+        ],
+        "type": "Point"
+      },
+      "id": "hv75087152",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75087152",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=hv75087152&format=geojson",
+        "dmin": 0.03701,
+        "felt": null,
+        "gap": 106,
+        "ids": ",hv75087152,",
+        "mag": 2.51,
+        "magType": "md",
+        "mmi": null,
+        "net": "hv",
+        "nst": 45,
+        "place": "4 km SSW of P\u0101hala, Hawaii",
+        "rms": 0.180000007,
+        "sig": 97,
+        "sources": ",hv,",
+        "status": "automatic",
+        "time": 1797779734620,
+        "title": "M 2.5 - 4 km SSW of P\u0101hala, Hawaii",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797779949570,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/hv75087152"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.362831115723,
+          36.6985015869141,
+          5.15999984741211
+        ],
+        "type": "Point"
+      },
+      "id": "nc75481171",
+      "properties": {
+        "alert": null,
+        "cdi": 2.7,
+        "code": "75481171",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75481171&format=geojson",
+        "dmin": 0.01587,
+        "felt": 2,
+        "gap": 24,
+        "ids": ",nc75481171,",
+        "mag": 2.9,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 65,
+        "place": "11 km SSW of Tres Pinos, CA",
+        "rms": 0.26,
+        "sig": 130,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1797779731940,
+        "title": "M 2.9 - 11 km SSW of Tres Pinos, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797781341565,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75481171"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -150.929,
+          61.886,
+          68.7
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zdcjqd",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zdcjqd",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zdcjqd&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 43,
+        "ids": ",aka2026zdcjqd,",
+        "mag": 2.7,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 91,
+        "place": "27 km ESE of Skwentna, Alaska",
+        "rms": 0.7,
+        "sig": 112,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797776353713,
+        "title": "M 2.7 - 27 km ESE of Skwentna, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797776542148,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdcjqd"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -150.089,
+          61.76,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zdazyx",
+      "properties": {
+        "alert": null,
+        "cdi": 2,
+        "code": "a2026zdazyx",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zdazyx&format=geojson",
+        "dmin": 0.6,
+        "felt": 1,
+        "gap": 43,
+        "ids": ",aka2026zdazyx,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 49,
+        "place": "3 km WNW of Willow, Alaska",
+        "rms": 0.7,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797773886457,
+        "title": "M 2.5 - 3 km WNW of Willow, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1797784399493,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zdazyx"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -172.5998,
+          -17.6194,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7f6",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7f6",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7f6&format=geojson",
+        "dmin": 2.92,
+        "felt": null,
+        "gap": 70,
+        "ids": ",usauto7000u7f6,us7000u7f6,",
+        "mag": 5.2,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 34,
+        "place": "185 km NE of Neiafu, Tonga",
+        "rms": 0.77,
+        "sig": 416,
+        "sources": ",usauto,us,",
+        "status": "reviewed",
+        "time": 1797772165881,
+        "title": "M 5.2 - 185 km NE of Neiafu, Tonga",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "tz": null,
+        "updated": 1797773372040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7f6"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -145.389,
+          59.267,
+          19.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zcyudo",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zcyudo",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zcyudo&format=geojson",
+        "dmin": 0.5,
+        "felt": null,
+        "gap": 168,
+        "ids": ",aka2026zcyudo,",
+        "mag": 3.2,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 114,
+        "place": "143 km S of Cordova, Alaska",
+        "rms": 0.8,
+        "sig": 158,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797769887430,
+        "title": "M 3.2 - 143 km S of Cordova, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797770132794,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcyudo"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -153.53,
+          60.03,
+          166.1
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zcvldb",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zcvldb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zcvldb&format=geojson",
+        "dmin": 0.2,
+        "felt": null,
+        "gap": 141,
+        "ids": ",aka2026zcvldb,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 39,
+        "place": "42 km NE of Pedro Bay, Alaska",
+        "rms": 0.6,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797763943514,
+        "title": "M 2.6 - 42 km NE of Pedro Bay, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797764142330,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zcvldb"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1797796473000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
