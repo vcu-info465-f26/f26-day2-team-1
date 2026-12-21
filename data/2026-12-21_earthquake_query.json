@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -176.356,
+    -9.4352,
+    5,
+    141.4622,
+    60.569,
+    118.503
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -176.356,
+          50.898,
+          12.2
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zfnfvl",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zfnfvl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zfnfvl&format=geojson",
+        "dmin": 1,
+        "felt": null,
+        "gap": 288,
+        "ids": ",aka2026zfnfvl,",
+        "mag": 3.1,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 18,
+        "place": "110 km S of Adak, Alaska",
+        "rms": 0.3,
+        "sig": 148,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1797889446257,
+        "title": "M 3.1 - 110 km S of Adak, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797891356936,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfnfvl"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -174.948,
+          51.443,
+          12.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zfmdmd",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zfmdmd",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zfmdmd&format=geojson",
+        "dmin": 0.8,
+        "felt": null,
+        "gap": 218,
+        "ids": ",aka2026zfmdmd,",
+        "mag": 3.7,
+        "magType": "ml",
+        "mmi": 2.445,
+        "net": "ak",
+        "nst": 32,
+        "place": "98 km SSW of Atka, Alaska",
+        "rms": 0.8,
+        "sig": 211,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1797887478666,
+        "title": "M 3.7 - 98 km SSW of Atka, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797890918252,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfmdmd"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -174.9995,
+          52.2169,
+          118.503
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7qu",
+      "properties": {
+        "alert": "green",
+        "cdi": null,
+        "code": "7000u7qu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7qu&format=geojson",
+        "dmin": 0.484,
+        "felt": null,
+        "gap": 95,
+        "ids": ",us7000u7qu,attqexqh,usauto7000u7qu,aka2026zfliol,",
+        "mag": 5.5,
+        "magType": "mb",
+        "mmi": 3.534,
+        "net": "us",
+        "nst": 115,
+        "place": "54 km W of Atka, Alaska",
+        "rms": 1.36,
+        "sig": 465,
+        "sources": ",us,at,usauto,ak,",
+        "status": "reviewed",
+        "time": 1797886024311,
+        "title": "M 5.5 - 54 km W of Atka, Alaska",
+        "tsunami": 1,
+        "type": "earthquake",
+        "types": ",event-sequence,impact-link,internal-moment-tensor,losspager,oaf,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797893548585,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qu"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -80.8167,
+          7.6776,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7qc",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7qc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7qc&format=geojson",
+        "dmin": 1.769,
+        "felt": null,
+        "gap": 138,
+        "ids": ",us7000u7qc,",
+        "mag": 4.4,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 30,
+        "place": "9 km WSW of Quebrada del Rosario, Panama",
+        "rms": 1.29,
+        "sig": 298,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797883926778,
+        "title": "M 4.4 - 9 km WSW of Quebrada del Rosario, Panama",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797885655040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7qc"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -137.702,
+          58.571,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zfirrz",
+      "properties": {
+        "alert": "green",
+        "cdi": 3.4,
+        "code": "a2026zfirrz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zfirrz&format=geojson",
+        "dmin": 1,
+        "felt": 8,
+        "gap": 139,
+        "ids": ",aka2026zfirrz,attqeu1s,us7000u7pz,",
+        "mag": 4.2,
+        "magType": "ml",
+        "mmi": 4.13,
+        "net": "ak",
+        "nst": 58,
+        "place": "89 km WNW of Elfin Cove, Alaska",
+        "rms": 2.3,
+        "sig": 274,
+        "sources": ",ak,at,us,",
+        "status": "reviewed",
+        "time": 1797881250289,
+        "title": "M 4.2 - 89 km WNW of Elfin Cove, Alaska",
+        "tsunami": 1,
+        "type": "earthquake",
+        "types": ",dyfi,impact-link,losspager,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797888915085,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfirrz"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          141.4622,
+          29.1149,
+          54.115
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7pn",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7pn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7pn&format=geojson",
+        "dmin": 7.261,
+        "felt": null,
+        "gap": 21,
+        "ids": ",usauto7000u7pn,us7000u7pn,",
+        "mag": 5.1,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 109,
+        "place": "Izu Islands, Japan region",
+        "rms": 1.43,
+        "sig": 400,
+        "sources": ",usauto,us,",
+        "status": "reviewed",
+        "time": 1797879331717,
+        "title": "M 5.1 - Izu Islands, Japan region",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "tz": null,
+        "updated": 1797880648040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pn"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -156.43,
+          56.55,
+          23
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zfgjvw",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zfgjvw",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zfgjvw&format=geojson",
+        "dmin": 1,
+        "felt": null,
+        "gap": 182,
+        "ids": ",us7000u7pc,aka2026zfgjvw,",
+        "mag": 3.3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 54,
+        "place": "122 km SSE of Ugashik, Alaska",
+        "rms": 0.7,
+        "sig": 168,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1797877125994,
+        "title": "M 3.3 - 122 km SSE of Ugashik, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797887069040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zfgjvw"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -78.5653,
+          -5.1927,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7pb",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7pb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7pb&format=geojson",
+        "dmin": 2.216,
+        "felt": null,
+        "gap": 137,
+        "ids": ",us7000u7pb,",
+        "mag": 4.3,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 31,
+        "place": "48 km NNW of La Peca, Peru",
+        "rms": 0.61,
+        "sig": 284,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797876809933,
+        "title": "M 4.3 - 48 km NNW of La Peca, Peru",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797879573040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7pb"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -142.714,
+          60.569,
+          11.4
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zffxdc",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zffxdc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zffxdc&format=geojson",
+        "dmin": 0.2,
+        "felt": null,
+        "gap": 50,
+        "ids": ",aka2026zffxdc,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 52,
+        "place": "96 km S of McCarthy, Alaska",
+        "rms": 0.9,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797876243687,
+        "title": "M 2.5 - 96 km S of McCarthy, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797876343399,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zffxdc"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          112.8761,
+          -9.4352,
+          35
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7nf",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7nf",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7nf&format=geojson",
+        "dmin": 7.151,
+        "felt": null,
+        "gap": 127,
+        "ids": ",us7000u7nf,",
+        "mag": 4.6,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 35,
+        "place": "136 km S of Dampit, Indonesia",
+        "rms": 0.68,
+        "sig": 326,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797872202307,
+        "title": "M 4.6 - 136 km S of Dampit, Indonesia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797882380040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7nf"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.8.4",
+    "generated": 1797893737000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
