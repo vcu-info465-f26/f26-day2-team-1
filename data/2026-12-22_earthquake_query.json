@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -172.1082,
+    -17.2391,
+    5,
+    149.3026,
+    64.6137,
+    68.056
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -150.029,
+          61.627,
+          54.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zhiamk",
+      "properties": {
+        "alert": null,
+        "cdi": 1,
+        "code": "a2026zhiamk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zhiamk&format=geojson",
+        "dmin": 0.4,
+        "felt": 1,
+        "gap": 42,
+        "ids": ",aka2026zhiamk,",
+        "mag": 3.2,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 104,
+        "place": "11 km W of Houston, Alaska",
+        "rms": 0.8,
+        "sig": 158,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1797973631791,
+        "title": "M 3.2 - 11 km W of Houston, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1797974415839,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zhiamk"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -126.3616,
+          42.4938,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7y9",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7y9",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7y9&format=geojson",
+        "dmin": 1.501,
+        "felt": null,
+        "gap": 197,
+        "ids": ",us7000u7y9,",
+        "mag": 4.2,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 43,
+        "place": "155 km W of Port Orford, Oregon",
+        "rms": 0.82,
+        "sig": 271,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797971993449,
+        "title": "M 4.2 - 155 km W of Port Orford, Oregon",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",event-sequence,oaf,origin,phase-data,",
+        "tz": null,
+        "updated": 1797974402012,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y9"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -172.1082,
+          -17.2391,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7y7",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7y7",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7y7&format=geojson",
+        "dmin": 2.761,
+        "felt": null,
+        "gap": 55,
+        "ids": ",us7000u7y7,",
+        "mag": 5.2,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 66,
+        "place": "229 km SE of Hihifo, Tonga",
+        "rms": 0.54,
+        "sig": 416,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797970868767,
+        "title": "M 5.2 - 229 km SE of Hihifo, Tonga",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797972121040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y7"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.949333190918,
+          37.7958335876465,
+          7.73999977111816
+        ],
+        "type": "Point"
+      },
+      "id": "nc75482091",
+      "properties": {
+        "alert": null,
+        "cdi": 2.7,
+        "code": "75482091",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75482091&format=geojson",
+        "dmin": 0.01736,
+        "felt": 24,
+        "gap": 49,
+        "ids": ",nc75482091,us7000u7y2,",
+        "mag": 2.65,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 67,
+        "place": "3 km NE of San Ramon, CA",
+        "rms": 0.1,
+        "sig": 115,
+        "sources": ",nc,us,",
+        "status": "automatic",
+        "time": 1797969395810,
+        "title": "M 2.7 - 3 km NE of San Ramon, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1797973999432,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75482091"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -78.6952,
+          3.902,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7y1",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7y1",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7y1&format=geojson",
+        "dmin": 2.596,
+        "felt": null,
+        "gap": 128,
+        "ids": ",us7000u7y1,",
+        "mag": 4.7,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 42,
+        "place": "152 km WSW of Santa Genoveva de Docord\u00f3, Colombia",
+        "rms": 0.81,
+        "sig": 340,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797969301062,
+        "title": "M 4.7 - 152 km WSW of Santa Genoveva de Docord\u00f3, Colombia",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797973354040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7y1"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -17.7905,
+          64.6137,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7xj",
+      "properties": {
+        "alert": "green",
+        "cdi": null,
+        "code": "7000u7xj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7xj&format=geojson",
+        "dmin": 1.526,
+        "felt": null,
+        "gap": 45,
+        "ids": ",us7000u7xj,usauto7000u7xj,",
+        "mag": 5.4,
+        "magType": "mww",
+        "mmi": 7.46,
+        "net": "us",
+        "nst": 167,
+        "place": "120 km S of Akureyri, Iceland",
+        "rms": 0.96,
+        "sig": 449,
+        "sources": ",us,usauto,",
+        "status": "reviewed",
+        "time": 1797961411332,
+        "title": "M 5.4 - 120 km S of Akureyri, Iceland",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",ground-failure,internal-moment-tensor,losspager,moment-tensor,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1797969056648,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7xj"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          67.6018,
+          -1.3491,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7x8",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7x8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7x8&format=geojson",
+        "dmin": 5.694,
+        "felt": null,
+        "gap": 68,
+        "ids": ",us7000u7x8,",
+        "mag": 4.6,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 47,
+        "place": "Carlsberg Ridge",
+        "rms": 0.67,
+        "sig": 326,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797957479594,
+        "title": "M 4.6 - Carlsberg Ridge",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797960350040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x8"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -3.8537,
+          37.0406,
+          7.412
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7x6",
+      "properties": {
+        "alert": null,
+        "cdi": 6.7,
+        "code": "7000u7x6",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7x6&format=geojson",
+        "dmin": 2.531,
+        "felt": 17,
+        "gap": 67,
+        "ids": ",us7000u7x6,",
+        "mag": 4.8,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 156,
+        "place": "2 km WNW of Agr\u00f3n, Spain",
+        "rms": 0.8,
+        "sig": 366,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797957155699,
+        "title": "M 4.8 - 2 km WNW of Agr\u00f3n, Spain",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1797974146027,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7x6"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -157.387,
+          54.807,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zgwbbz",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zgwbbz",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zgwbbz&format=geojson",
+        "dmin": 1.6,
+        "felt": null,
+        "gap": 328,
+        "ids": ",us7000u7w8,aka2026zgwbbz,",
+        "mag": 3,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 8,
+        "place": "165 km SE of Perryville, Alaska",
+        "rms": 0.8,
+        "sig": 138,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1797952085723,
+        "title": "M 3.0 - 165 km SE of Perryville, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797956848040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zgwbbz"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          149.3026,
+          -6.5535,
+          68.056
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u7w9",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u7w9",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u7w9&format=geojson",
+        "dmin": 3.539,
+        "felt": null,
+        "gap": 115,
+        "ids": ",us7000u7w9,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 31,
+        "place": "46 km SW of Kandrian, Papua New Guinea",
+        "rms": 0.99,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1797951629682,
+        "title": "M 4.5 - 46 km SW of Kandrian, Papua New Guinea",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1797954836040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u7w9"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.8.4",
+    "generated": 1797974489000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
