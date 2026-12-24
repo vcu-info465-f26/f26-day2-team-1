@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -159.428,
+    -49.758,
+    5,
+    152.1982,
+    60.166,
+    109.3
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -150.801,
+          58.404,
+          5.1
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zkwmot",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zkwmot",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zkwmot&format=geojson",
+        "dmin": 0.9,
+        "felt": null,
+        "gap": 201,
+        "ids": ",aka2026zkwmot,",
+        "mag": 2.7,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 53,
+        "place": "113 km ENE of Ouzinkie, Alaska",
+        "rms": 0.8,
+        "sig": 112,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1798139980014,
+        "title": "M 2.7 - 113 km ENE of Ouzinkie, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798140162907,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkwmot"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          56.6363,
+          14.2139,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8ck",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8ck",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8ck&format=geojson",
+        "dmin": 10.683,
+        "felt": null,
+        "gap": 113,
+        "ids": ",us7000u8ck,",
+        "mag": 4.4,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 33,
+        "place": "Owen Fracture Zone region",
+        "rms": 0.4,
+        "sig": 298,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798137662641,
+        "title": "M 4.4 - Owen Fracture Zone region",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798142019040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8ck"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          58.4175,
+          -31.2808,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8cg",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8cg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8cg&format=geojson",
+        "dmin": 10.517,
+        "felt": null,
+        "gap": 86,
+        "ids": ",us7000u8cg,",
+        "mag": 5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 65,
+        "place": "Southwest Indian Ridge",
+        "rms": 0.46,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798133711036,
+        "title": "M 5.0 - Southwest Indian Ridge",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798135246040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cg"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          152.1982,
+          -5.5214,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8cb",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8cb",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8cb&format=geojson",
+        "dmin": 5.928,
+        "felt": null,
+        "gap": 62,
+        "ids": ",usauto7000u8cb,us7000u8cb,",
+        "mag": 5.1,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 56,
+        "place": "130 km S of Kokopo, Papua New Guinea",
+        "rms": 0.89,
+        "sig": 400,
+        "sources": ",usauto,us,",
+        "status": "reviewed",
+        "time": 1798131597192,
+        "title": "M 5.1 - 130 km S of Kokopo, Papua New Guinea",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",internal-moment-tensor,origin,phase-data,",
+        "tz": null,
+        "updated": 1798132755040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8cb"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.786,
+          60.166,
+          109.3
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zkrpnc",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zkrpnc",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zkrpnc&format=geojson",
+        "dmin": 0.1,
+        "felt": null,
+        "gap": 60,
+        "ids": ",us7000u8c8,aka2026zkrpnc,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 113,
+        "place": "63 km W of Ninilchik, Alaska",
+        "rms": 0.7,
+        "sig": 96,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1798131198188,
+        "title": "M 2.5 - 63 km W of Ninilchik, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798141035040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkrpnc"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          76.39,
+          32.3667,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8c3",
+      "properties": {
+        "alert": null,
+        "cdi": 4.2,
+        "code": "7000u8c3",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8c3&format=geojson",
+        "dmin": 2.918,
+        "felt": 38,
+        "gap": 44,
+        "ids": ",us7000u8c3,",
+        "mag": 5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 75,
+        "place": "17 km NNE of Dharamsala, India",
+        "rms": 1.03,
+        "sig": 401,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798129433844,
+        "title": "M 5.0 - 17 km NNE of Dharamsala, India",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1798135838666,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8c3"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -159.428,
+          57.957,
+          5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zkpulk",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zkpulk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zkpulk&format=geojson",
+        "dmin": 1.2,
+        "felt": null,
+        "gap": 282,
+        "ids": ",aka2026zkpulk,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 7,
+        "place": "110 km SSW of Clarks Point, Alaska",
+        "rms": 0.8,
+        "sig": 104,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1798127932270,
+        "title": "M 2.6 - 110 km SSW of Clarks Point, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798128032471,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zkpulk"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          125.5391,
+          -49.758,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8bu",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8bu",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8bu&format=geojson",
+        "dmin": 17.911,
+        "felt": null,
+        "gap": 152,
+        "ids": ",us7000u8bu,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 15,
+        "place": "western Indian-Antarctic Ridge",
+        "rms": 0.73,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798125917666,
+        "title": "M 4.5 - western Indian-Antarctic Ridge",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798142905040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bu"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.842,
+          17.9368333333333,
+          13.9
+        ],
+        "type": "Point"
+      },
+      "id": "pr71542078",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71542078",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71542078&format=geojson",
+        "dmin": 0.05199,
+        "felt": null,
+        "gap": 181,
+        "ids": ",us7000u8bt,pr71542078,",
+        "mag": 2.85,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 26,
+        "place": "6 km SSW of Indios, Puerto Rico",
+        "rms": 0.14,
+        "sig": 125,
+        "sources": ",us,pr,",
+        "status": "reviewed",
+        "time": 1798125890000,
+        "title": "M 2.9 - 6 km SSW of Indios, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798129182860,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542078"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -71.3057,
+          -35.4832,
+          93.186
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8bl",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8bl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8bl&format=geojson",
+        "dmin": 0.294,
+        "felt": null,
+        "gap": 132,
+        "ids": ",us7000u8bl,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 25,
+        "place": "17 km ENE of San Clemente, Chile",
+        "rms": 0.64,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798123311035,
+        "title": "M 4.5 - 17 km ENE of San Clemente, Chile",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798141883040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8bl"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1798146810000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
