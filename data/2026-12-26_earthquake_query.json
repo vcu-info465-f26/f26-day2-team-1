@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -155.5874,
+    -26.248,
+    7.27,
+    105.6369,
+    58.718,
+    79.9
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -155.5874,
+          19.4713,
+          32.757
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8p5",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8p5",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8p5&format=geojson",
+        "dmin": 0.065,
+        "felt": null,
+        "gap": 80,
+        "ids": ",us7000u8p5,",
+        "mag": 2.8,
+        "magType": "ml",
+        "mmi": null,
+        "net": "us",
+        "nst": 21,
+        "place": "29 km E of Honaunau-Napoopoo, Hawaii",
+        "rms": 0.62,
+        "sig": 121,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798309525844,
+        "title": "M 2.8 - 29 km E of Honaunau-Napoopoo, Hawaii",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798312422040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8p5"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -153.6,
+          58.704,
+          79.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zoisun",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zoisun",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zoisun&format=geojson",
+        "dmin": 0.2,
+        "felt": null,
+        "gap": 82,
+        "ids": ",us7000u8nu,aka2026zoisun,",
+        "mag": 2.6,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 97,
+        "place": "82 km NNW of Aleneva, Alaska",
+        "rms": 0.6,
+        "sig": 104,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1798302368098,
+        "title": "M 2.6 - 82 km NNW of Aleneva, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798313268040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zoisun"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -68.2178333333333,
+          17.9915,
+          63.1
+        ],
+        "type": "Point"
+      },
+      "id": "pr71542243",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71542243",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71542243&format=geojson",
+        "dmin": 0.5428,
+        "felt": null,
+        "gap": 254,
+        "ids": ",us7000u8ns,pr71542243,",
+        "mag": 3.06,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 12,
+        "place": "59 km SE of Boca de Yuma, Dominican Republic",
+        "rms": 0.26,
+        "sig": 144,
+        "sources": ",us,pr,",
+        "status": "reviewed",
+        "time": 1798299596180,
+        "title": "M 3.1 - 59 km SE of Boca de Yuma, Dominican Republic",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798313005040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542243"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -151.222,
+          58.718,
+          13.5
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zohcqp",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zohcqp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zohcqp&format=geojson",
+        "dmin": 0.6,
+        "felt": null,
+        "gap": 141,
+        "ids": ",us7000u8np,aka2026zohcqp,",
+        "mag": 2.9,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 100,
+        "place": "78 km SSE of Port Graham, Alaska",
+        "rms": 0.6,
+        "sig": 129,
+        "sources": ",us,ak,",
+        "status": "automatic",
+        "time": 1798299432938,
+        "title": "M 2.9 - 78 km SSE of Port Graham, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798312586040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zohcqp"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -70.8028,
+          -26.248,
+          34.676
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8nl",
+      "properties": {
+        "alert": null,
+        "cdi": 3.4,
+        "code": "7000u8nl",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8nl&format=geojson",
+        "dmin": 0.208,
+        "felt": 2,
+        "gap": 138,
+        "ids": ",us7000u8nl,",
+        "mag": 5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 48,
+        "place": "77 km WNW of Diego de Almagro, Chile",
+        "rms": 0.87,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798297052650,
+        "title": "M 5.0 - 77 km WNW of Diego de Almagro, Chile",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1798300510757,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8nl"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.272331237793,
+          36.6326675415039,
+          7.51999998092651
+        ],
+        "type": "Point"
+      },
+      "id": "nc75484381",
+      "properties": {
+        "alert": null,
+        "cdi": 2,
+        "code": "75484381",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75484381&format=geojson",
+        "dmin": 0.07319,
+        "felt": 1,
+        "gap": 27,
+        "ids": ",nc75484381,us7000u8ni,",
+        "mag": 2.79,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 60,
+        "place": "16 km NW of Pinnacles, CA",
+        "rms": 0.23,
+        "sig": 120,
+        "sources": ",nc,us,",
+        "status": "automatic",
+        "time": 1798295952260,
+        "title": "M 2.8 - 16 km NW of Pinnacles, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1798301614059,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484381"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -115.50167,
+          31.488,
+          7.27
+        ],
+        "type": "Point"
+      },
+      "id": "ci41380703",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "41380703",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=ci41380703&format=geojson",
+        "dmin": 0.2598,
+        "felt": null,
+        "gap": 121,
+        "ids": ",ci41380703,",
+        "mag": 2.79,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ci",
+        "nst": 12,
+        "place": "88 km SSW of Alberto Oviedo Mota, B.C., MX",
+        "rms": 0.27,
+        "sig": 120,
+        "sources": ",ci,",
+        "status": "reviewed",
+        "time": 1798283457620,
+        "title": "M 2.8 - 88 km SSW of Alberto Oviedo Mota, B.C., MX",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1798301902447,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/ci41380703"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -89.4813333333333,
+          36.2435,
+          9.89
+        ],
+        "type": "Point"
+      },
+      "id": "nm60629736",
+      "properties": {
+        "alert": null,
+        "cdi": 4.5,
+        "code": "60629736",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nm60629736&format=geojson",
+        "dmin": 0.02703,
+        "felt": 240,
+        "gap": 34,
+        "ids": ",nm60629736,us7000u8mx,",
+        "mag": 3.67,
+        "magType": "mw",
+        "mmi": 4.833,
+        "net": "nm",
+        "nst": 72,
+        "place": "2 km SSE of Ridgely, Tennessee",
+        "rms": 0.17,
+        "sig": 315,
+        "sources": ",nm,us,",
+        "status": "reviewed",
+        "time": 1798279851190,
+        "title": "M 3.7 - 2 km SSE of Ridgely, Tennessee",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1798314842314,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nm60629736"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          105.6369,
+          29.0843,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8mq",
+      "properties": {
+        "alert": null,
+        "cdi": 2,
+        "code": "7000u8mq",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8mq&format=geojson",
+        "dmin": 7.044,
+        "felt": 5,
+        "gap": 48,
+        "ids": ",us7000u8mq,",
+        "mag": 5.1,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 60,
+        "place": "0 km WNW of Yunjin, China",
+        "rms": 0.6,
+        "sig": 401,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798275487116,
+        "title": "M 5.1 - 0 km WNW of Yunjin, China",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1798292062047,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mq"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          76.4055,
+          32.9365,
+          21.843
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8mn",
+      "properties": {
+        "alert": null,
+        "cdi": 2,
+        "code": "7000u8mn",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8mn&format=geojson",
+        "dmin": 2.722,
+        "felt": 1,
+        "gap": 211,
+        "ids": ",us7000u8mn,",
+        "mag": 4.6,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 34,
+        "place": "49 km NNE of Chamba, India",
+        "rms": 0.68,
+        "sig": 326,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798275365974,
+        "title": "M 4.6 - 49 km NNE of Chamba, India",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1798306952172,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8mn"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1798315233000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
