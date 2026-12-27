@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -149.949,
+    -17.6701,
+    7.95,
+    85.1826,
+    61.466,
+    159.517
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -112.677666666667,
+          37.7051666666667,
+          7.95
+        ],
+        "type": "Point"
+      },
+      "id": "uu80168836",
+      "properties": {
+        "alert": null,
+        "cdi": 3.8,
+        "code": "80168836",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=uu80168836&format=geojson",
+        "dmin": 0.1837,
+        "felt": 1,
+        "gap": 46,
+        "ids": ",uu80168836,",
+        "mag": 2.57,
+        "magType": "ml",
+        "mmi": null,
+        "net": "uu",
+        "nst": 23,
+        "place": "15 km E of Brian Head, Utah",
+        "rms": 0.17,
+        "sig": 102,
+        "sources": ",uu,",
+        "status": "reviewed",
+        "time": 1798396735900,
+        "title": "M 2.6 - 15 km E of Brian Head, Utah",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1798399202117,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/uu80168836"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.6758333333333,
+          18.1203333333333,
+          17.39
+        ],
+        "type": "Point"
+      },
+      "id": "pr71542333",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71542333",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71542333&format=geojson",
+        "dmin": 0.1016,
+        "felt": null,
+        "gap": 86,
+        "ids": ",pr71542333,",
+        "mag": 2.51,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 18,
+        "place": "6 km SE of Adjuntas, Puerto Rico",
+        "rms": 0.2,
+        "sig": 97,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1798396615770,
+        "title": "M 2.5 - 6 km SE of Adjuntas, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798399458250,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542333"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.1336,
+          18.255,
+          48
+        ],
+        "type": "Point"
+      },
+      "id": "pr2026361000",
+      "properties": {
+        "alert": null,
+        "cdi": 3.8,
+        "code": "2026361000",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr2026361000&format=geojson",
+        "dmin": 0.0736,
+        "felt": 5,
+        "gap": 114,
+        "ids": ",us7000u8v8,pr2026361000,",
+        "mag": 3.76,
+        "magType": "md",
+        "mmi": 3.658,
+        "net": "pr",
+        "nst": 24,
+        "place": "3 km W of Aguas Buenas, Puerto Rico",
+        "rms": 0.23,
+        "sig": 219,
+        "sources": ",us,pr,",
+        "status": "reviewed",
+        "time": 1798395268550,
+        "title": "M 3.8 - 3 km W of Aguas Buenas, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1798402959553,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr2026361000"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -149.949,
+          61.466,
+          20.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zqcqgk",
+      "properties": {
+        "alert": null,
+        "cdi": 3.1,
+        "code": "a2026zqcqgk",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zqcqgk&format=geojson",
+        "dmin": 0.4,
+        "felt": 5,
+        "gap": 44,
+        "ids": ",aka2026zqcqgk,us7000u8un,",
+        "mag": 3.1,
+        "magType": "ml",
+        "mmi": 2.169,
+        "net": "ak",
+        "nst": 127,
+        "place": "6 km S of Big Lake, Alaska",
+        "rms": 1.4,
+        "sig": 149,
+        "sources": ",ak,us,",
+        "status": "automatic",
+        "time": 1798384936331,
+        "title": "M 3.1 - 6 km S of Big Lake, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1798399645645,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zqcqgk"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          85.1826,
+          49.5963,
+          29.806
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8uh",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8uh",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8uh&format=geojson",
+        "dmin": 2.146,
+        "felt": null,
+        "gap": 103,
+        "ids": ",us7000u8uh,",
+        "mag": 4.5,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 47,
+        "place": "68 km ESE of Maleyevsk, Kazakhstan",
+        "rms": 0.94,
+        "sig": 312,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798379947547,
+        "title": "M 4.5 - 68 km ESE of Maleyevsk, Kazakhstan",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798385950040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8uh"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -121.954002380371,
+          37.7934989929199,
+          8.15999984741211
+        ],
+        "type": "Point"
+      },
+      "id": "nc75484716",
+      "properties": {
+        "alert": null,
+        "cdi": 2,
+        "code": "75484716",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75484716&format=geojson",
+        "dmin": 0.01963,
+        "felt": 3,
+        "gap": 58,
+        "ids": ",nc75484716,",
+        "mag": 2.62,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 51,
+        "place": "3 km NE of San Ramon, CA",
+        "rms": 0.09,
+        "sig": 106,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1798378857420,
+        "title": "M 2.6 - 3 km NE of San Ramon, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,focal-mechanism,nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1798397867008,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75484716"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          76.3612,
+          32.9329,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8tp",
+      "properties": {
+        "alert": null,
+        "cdi": 4.6,
+        "code": "7000u8tp",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8tp&format=geojson",
+        "dmin": 2.687,
+        "felt": 7,
+        "gap": 80,
+        "ids": ",us7000u8tp,",
+        "mag": 4.9,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 48,
+        "place": "47 km NNE of Chamba, India",
+        "rms": 1.08,
+        "sig": 373,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798374543508,
+        "title": "M 4.9 - 47 km NNE of Chamba, India",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",dyfi,origin,phase-data,",
+        "tz": null,
+        "updated": 1798392723788,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tp"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -32.7721,
+          57.7208,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8tj",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8tj",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8tj&format=geojson",
+        "dmin": 8.937,
+        "felt": null,
+        "gap": 50,
+        "ids": ",us7000u8tj,",
+        "mag": 5,
+        "magType": "mww",
+        "mmi": null,
+        "net": "us",
+        "nst": 64,
+        "place": "Reykjanes Ridge",
+        "rms": 1.09,
+        "sig": 385,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798372042498,
+        "title": "M 5.0 - Reykjanes Ridge",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798373246040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tj"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -32.8488,
+          57.8537,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8tg",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8tg",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8tg&format=geojson",
+        "dmin": 14.956,
+        "felt": null,
+        "gap": 132,
+        "ids": ",us7000u8tg,",
+        "mag": 4.7,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 45,
+        "place": "Reykjanes Ridge",
+        "rms": 0.99,
+        "sig": 340,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798370868593,
+        "title": "M 4.7 - Reykjanes Ridge",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798374385040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8tg"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -69.5829,
+          -17.6701,
+          159.517
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u8t8",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u8t8",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u8t8&format=geojson",
+        "dmin": 0.126,
+        "felt": null,
+        "gap": 98,
+        "ids": ",us7000u8t8,",
+        "mag": 4.4,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 23,
+        "place": "41 km ENE of Palca, Peru",
+        "rms": 0.75,
+        "sig": 298,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798367033874,
+        "title": "M 4.4 - 41 km ENE of Palca, Peru",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798374847040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u8t8"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1798403449000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
