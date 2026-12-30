@@ -1,0 +1,422 @@
+{
+  "bbox": [
+    -173.6792,
+    -17.577,
+    4.4753,
+    88.2862,
+    61.417,
+    105.919
+  ],
+  "features": [
+    {
+      "geometry": {
+        "coordinates": [
+          -18.1903,
+          -0.1716,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u9fv",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u9fv",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9fv&format=geojson",
+        "dmin": 8.603,
+        "felt": null,
+        "gap": 75,
+        "ids": ",us7000u9fv,",
+        "mag": 4.6,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 27,
+        "place": "central Mid-Atlantic Ridge",
+        "rms": 0.56,
+        "sig": 326,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798665899949,
+        "title": "M 4.6 - central Mid-Atlantic Ridge",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798667630040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9fv"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -173.6792,
+          -15.3972,
+          105.919
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u9f6",
+      "properties": {
+        "alert": "green",
+        "cdi": null,
+        "code": "7000u9f6",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9f6&format=geojson",
+        "dmin": 2.36,
+        "felt": null,
+        "gap": 54,
+        "ids": ",usauto7000u9f6,us7000u9f6,",
+        "mag": 5.4,
+        "magType": "mww",
+        "mmi": 3.964,
+        "net": "us",
+        "nst": 63,
+        "place": "62 km NNE of Hihifo, Tonga",
+        "rms": 0.86,
+        "sig": 449,
+        "sources": ",usauto,us,",
+        "status": "reviewed",
+        "time": 1798662318091,
+        "title": "M 5.4 - 62 km NNE of Hihifo, Tonga",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",internal-moment-tensor,losspager,origin,phase-data,shakemap,",
+        "tz": null,
+        "updated": 1798664073773,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9f6"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -152.49,
+          59.767,
+          76.4
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zwardo",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zwardo",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zwardo&format=geojson",
+        "dmin": 0.3,
+        "felt": null,
+        "gap": 87,
+        "ids": ",aka2026zwardo,",
+        "mag": 2.7,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 68,
+        "place": "37 km W of Anchor Point, Alaska",
+        "rms": 0.6,
+        "sig": 112,
+        "sources": ",ak,",
+        "status": "automatic",
+        "time": 1798662065641,
+        "title": "M 2.7 - 37 km W of Anchor Point, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798662290397,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zwardo"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          88.2862,
+          -12.6749,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u9ey",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u9ey",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ey&format=geojson",
+        "dmin": 8.364,
+        "felt": null,
+        "gap": 41,
+        "ids": ",us7000u9ey,",
+        "mag": 5.1,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 128,
+        "place": "South Indian Ocean",
+        "rms": 0.67,
+        "sig": 400,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798660610098,
+        "title": "M 5.1 - South Indian Ocean",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798661714040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ey"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -118.05,
+          38.0467,
+          4.4753
+        ],
+        "type": "Point"
+      },
+      "id": "nn00928712",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "00928712",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nn00928712&format=geojson",
+        "dmin": 0.371,
+        "felt": null,
+        "gap": 58,
+        "ids": ",us7000u9et,nn00928712,",
+        "mag": 2.7,
+        "magType": "ml",
+        "mmi": null,
+        "net": "nn",
+        "nst": 20,
+        "place": "38 km S of Mina, Nevada",
+        "rms": 0.1705,
+        "sig": 112,
+        "sources": ",us,nn,",
+        "status": "reviewed",
+        "time": 1798659623227,
+        "title": "M 2.7 - 38 km S of Mina, Nevada",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798667648040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nn00928712"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.4213333333333,
+          18.2538333333333,
+          36.99
+        ],
+        "type": "Point"
+      },
+      "id": "pr71542578",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71542578",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71542578&format=geojson",
+        "dmin": 0.08517,
+        "felt": null,
+        "gap": 111,
+        "ids": ",pr71542578,",
+        "mag": 2.82,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 14,
+        "place": "4 km NW of Orocovis, Puerto Rico",
+        "rms": 0.11,
+        "sig": 122,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1798658584410,
+        "title": "M 2.8 - 4 km NW of Orocovis, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798659538890,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542578"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -147.939,
+          61.417,
+          19.9
+        ],
+        "type": "Point"
+      },
+      "id": "aka2026zvybij",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "a2026zvybij",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=aka2026zvybij&format=geojson",
+        "dmin": 0.2,
+        "felt": null,
+        "gap": 58,
+        "ids": ",aka2026zvybij,",
+        "mag": 2.5,
+        "magType": "ml",
+        "mmi": null,
+        "net": "ak",
+        "nst": 45,
+        "place": "46 km SSW of Glacier View, Alaska",
+        "rms": 1,
+        "sig": 96,
+        "sources": ",ak,",
+        "status": "reviewed",
+        "time": 1798657378888,
+        "title": "M 2.5 - 46 km SSW of Glacier View, Alaska",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798667508690,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/aka2026zvybij"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -118.7431640625,
+          37.3325004577637,
+          14.6199998855591
+        ],
+        "type": "Point"
+      },
+      "id": "nc75485896",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "75485896",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=nc75485896&format=geojson",
+        "dmin": 0.2044,
+        "felt": null,
+        "gap": 132,
+        "ids": ",nc75485896,",
+        "mag": 2.57,
+        "magType": "md",
+        "mmi": null,
+        "net": "nc",
+        "nst": 10,
+        "place": "16 km SW of Round Valley, CA",
+        "rms": 0.09,
+        "sig": 102,
+        "sources": ",nc,",
+        "status": "automatic",
+        "time": 1798656020740,
+        "title": "M 2.6 - 16 km SW of Round Valley, CA",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",nearby-cities,origin,phase-data,scitech-link,",
+        "tz": null,
+        "updated": 1798657635152,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/nc75485896"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -66.9638333333333,
+          18.5145,
+          12.54
+        ],
+        "type": "Point"
+      },
+      "id": "pr71542573",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "71542573",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=pr71542573&format=geojson",
+        "dmin": 0.1474,
+        "felt": null,
+        "gap": 216,
+        "ids": ",pr71542573,",
+        "mag": 2.67,
+        "magType": "md",
+        "mmi": null,
+        "net": "pr",
+        "nst": 11,
+        "place": "5 km NNW of Quebradillas, Puerto Rico",
+        "rms": 0.21,
+        "sig": 110,
+        "sources": ",pr,",
+        "status": "reviewed",
+        "time": 1798655200180,
+        "title": "M 2.7 - 5 km NNW of Quebradillas, Puerto Rico",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798655872790,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/pr71542573"
+      },
+      "type": "Feature"
+    },
+    {
+      "geometry": {
+        "coordinates": [
+          -172.0961,
+          -17.577,
+          10
+        ],
+        "type": "Point"
+      },
+      "id": "us7000u9ec",
+      "properties": {
+        "alert": null,
+        "cdi": null,
+        "code": "7000u9ec",
+        "detail": "https://earthquake.usgs.gov/fdsnws/event/1/query?eventid=us7000u9ec&format=geojson",
+        "dmin": 2.541,
+        "felt": null,
+        "gap": 96,
+        "ids": ",us7000u9ec,",
+        "mag": 4.8,
+        "magType": "mb",
+        "mmi": null,
+        "net": "us",
+        "nst": 18,
+        "place": "232 km ENE of Neiafu, Tonga",
+        "rms": 1.02,
+        "sig": 354,
+        "sources": ",us,",
+        "status": "reviewed",
+        "time": 1798654982959,
+        "title": "M 4.8 - 232 km ENE of Neiafu, Tonga",
+        "tsunami": 0,
+        "type": "earthquake",
+        "types": ",origin,phase-data,",
+        "tz": null,
+        "updated": 1798657851040,
+        "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u9ec"
+      },
+      "type": "Feature"
+    }
+  ],
+  "metadata": {
+    "api": "2.9.0",
+    "generated": 1798667852000,
+    "limit": 10,
+    "offset": 1,
+    "status": 200,
+    "title": "USGS Earthquakes",
+    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&minmagnitude=2.5&orderby=time&limit=10"
+  },
+  "type": "FeatureCollection"
+}
